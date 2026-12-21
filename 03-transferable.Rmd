@@ -3,7 +3,7 @@
 ::: {.tada-key}
 **Transferability** is the ability for anyone to open the file, view the code and run
 it **without conversion or alteration**. It covers the FAIR principle of
-interoperability, meaning that anyone can open and use your code, and extends it
+interoperability as it applies to code, and extends it
 so that the code also runs on **different computers and operating systems**.
 :::
 
@@ -22,7 +22,7 @@ Transferability has two requirements, and you need both.
 
 Save code with an extension that matches the language: **`.R`**, **`.py`**,
 **`.cpp`**, or the equivalent standard format. These can be viewed, edited and
-saved by any text editor or IDE (RStudio, VS Code, PyCharm) on any system.
+saved by any text editor or IDE (RStudio, VS Code, PyCharm, Positron) on any system.
 
 **Do not share code inside `.pdf` or `.docx` files.** A PDF can be *viewed*, but editing it in an IDE requires extra libraries or
 software, or conversion to another file type.
@@ -51,7 +51,14 @@ for its author fails for everyone else (SORTEE Stage 5; [Pick et al. 2026]{.tada
 File paths must not depend on your local environment or directory structure, so
 use **relative** paths rather than local or user-specific ones. Put **data, code
 and all necessary materials in a single project directory**, since a relative
-path has to be relative to something.
+path has to be relative to something. Give the folder a sensible substructure,
+such as separate subfolders for data and code; Figure 3 in
+[Brun et al. 2025]{.tada-cite data-key="brun-2025"} is a good example, and
+[Start here](#quickstart-layout) has another.
+
+**Keep that structure when you archive.** If you share only the code folder,
+nobody else can tell where the data should sit relative to the scripts, and the
+paths stop working ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}).
 
 :::: {.tada-compare}
 ::: {.tada-before}
@@ -138,7 +145,7 @@ it hard-codes a path that exists only on your machine.
 
 #### Other IDEs {.unlisted .unnumbered}
 
-**VS Code.** Navigate to the project folder and open *the folder* rather than
+**VS Code and Positron.** Navigate to the project folder and open *the folder* rather than
 the individual file. This works like an RStudio project: the
 workspace root is the reference point for relative paths.
 
@@ -163,7 +170,7 @@ virtual environment, before running anything. See
 We left the following out of TADA's scope ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}), but they are
 worth knowing about because they fix failures that relative paths cannot.
 
-**Dependency and environment managers**, such as **`renv`** ([Ushey & Wickham 2023]{.tada-cite data-key="ushey-2023"}) in R
+**Dependency and environment managers**, such as **`renv`** ([Ushey & Wickham 2019]{.tada-cite data-key="ushey-2019"}) in R
 and **`conda`** ([conda contributors 2026]{.tada-cite data-key="conda-2026"}; widely used with Python, though it supports other languages), help make sure the same computational environment is
 used each time a project is run, typically via a lockfile.
 
@@ -199,7 +206,7 @@ Try doing all of these to make the dog happy.
 - [ ] Every script has a standard extension for its language (`.R`, `.py`, `.cpp`, …)
 - [ ] No code is distributed only inside a `.pdf` or `.docx`
 - [ ] If the language has no standard file type, the file opens in a plain text editor
-- [ ] Data, code and materials are all inside a single project directory
+- [ ] Data, code and materials are all inside a single project directory, archived with its folder structure intact
 - [ ] No `setwd()` (R) or `os.chdir()` (Python) anywhere in the code
 - [ ] No absolute paths (`/Users/…`, `C:/…`, `~/Dropbox/…`)
 - [ ] Paths are built with `here()` / `pyprojroot`, or are relative to the project root

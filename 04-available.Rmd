@@ -87,12 +87,12 @@ A worked example, using the TADA paper's own example repository:
 
 > **In the data availability statement.** All data and code needed to reproduce
 > the analyses are archived on Zenodo:
-> <https://doi.org/10.5281/zenodo.23648444>.
+> <https://doi.org/10.5281/zenodo.24798481>.
 >
 > **In the reference list.** Ivimey-Cook, E. R., & Pick, J. L. (2026).
 > *Example repository for: 'TADA! Simple guidelines to improve analytical code
-> sharing for transparency and reproducibility'* (Update_v2) [Computer
-> software]. Zenodo. <https://doi.org/10.5281/zenodo.23648444>
+> sharing for transparency and reproducibility'* (Update_V3) [Computer
+> software]. Zenodo. <https://doi.org/10.5281/zenodo.24798481>
 
 Both cite the version-specific DOI. The project's
 [base project-level DOI](#gloss-project-doi) (otherwise known as a concept DOI

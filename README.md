@@ -47,7 +47,7 @@ Read it at: <https://eivimeycook.github.io/TADA-Wiki/>
 | Transferable | File types, relative paths, `here` / `pyprojroot`, dependency managers, containers and workflow managers |
 | Available | Persistent identifiers, why GitHub is not an archive, repository comparison, embargoes, and how to anonymise data and code for double-blind review on each platform |
 | Documented | The README field by field, a worked example, choosing and attaching code and data licences |
-| Annotated | Chunk-level comments, signposting, collapsible sections, literate formats |
+| Annotated | Chunk-level comments, signposting, collapsible sections, dynamic documents (R Markdown, Quarto, Jupyter) |
 | Data & code sharing | Raw vs processed data, file formats, metadata, licences in brief |
 | The SORTEE guidelines | The six stages a data editor checks, common failures, advice for authors |
 | Code review | The four Rs, when review happens, running a code club, a reviewer's script |
@@ -61,8 +61,8 @@ Read it at: <https://eivimeycook.github.io/TADA-Wiki/>
 The wiki is a synthesis of three papers:
 
 - **Ivimey-Cook, E. R., Culina, A., Dimri, S., Grainger, M. J., Kar, F.,
-  Lagisz, M., Moran, N. P., Nakagawa, S., Roche, D. G., Tattan, S.,
-  Sánchez-Tójar, A., Windecker, S. M., & Pick, J. L.** (2025b). *TADA! Simple
+  Lagisz, M., Moran, N. P., Nakagawa, S., Roche, D. G.,
+  Sánchez-Tójar, A., Tattan, S., Windecker, S. M., & Pick, J. L.** (2025b). *TADA! Simple
   guidelines to improve analytical code sharing for transparency and
   reproducibility.* EcoEvoRxiv (preprint). <https://doi.org/10.32942/X2D93K>.
   Example repository, base project-level DOI (otherwise known as a concept DOI

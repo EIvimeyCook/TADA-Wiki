@@ -13,7 +13,7 @@ alteration, on a different computer and operating system.*
 - [ ] Every script has a standard extension for its language (`.R`, `.py`, `.cpp`, …)
 - [ ] No code is distributed only inside a `.pdf` or `.docx`
 - [ ] If the language has no standard format, the file opens in a plain text editor
-- [ ] Data, code and all necessary materials are in a single project directory
+- [ ] Data, code and all necessary materials are in a single project directory, archived with its folder structure intact
 - [ ] No `setwd()` (R) or `os.chdir()` (Python) anywhere
 - [ ] No absolute paths (`/Users/…`, `C:/…`)
 - [ ] Paths use `here()` / `pyprojroot`, or are relative to the project root
@@ -40,12 +40,12 @@ alteration, on a different computer and operating system.*
 *Accurate, detailed metadata describing the code files and their usage.*
 
 - [ ] A README (`.md` or `.txt`) is at the top level of the project
-- [ ] Manuscript title and abstract
+- [ ] A complete citation of the manuscript (with its DOI, if available), and its title and abstract
 - [ ] Authors, with a contact email
 - [ ] Relevant funders
 - [ ] Software and version (e.g. R v4.5.2)
-- [ ] Key packages with version numbers
-- [ ] Full environment dump (`sessionInfo()` / `session_info`) included or referenced
+- [ ] Packages used, with version numbers
+- [ ] Full environment dump (`sessionInfo()` / `session_info`) or lock file included or referenced
 - [ ] Where the data are, with a persistent identifier if archived separately
 - [ ] What each file contains
 - [ ] The order in which the code should be run
@@ -58,8 +58,8 @@ alteration, on a different computer and operating system.*
 
 ## A — Annotated
 
-*Comments within each code file, or code embedded in R Markdown/Quarto with
-descriptive text.*
+*Comments within each code file, or code embedded in a dynamic document (R
+Markdown, Quarto or Jupyter Notebook) with descriptive text.*
 
 - [ ] The script has a header at the top describing what it does and what it produces
 - [ ] Code is broken into logical, labelled chunks
@@ -70,8 +70,8 @@ descriptive text.*
 - [ ] Object names are interpretable by someone who did not write the code
 - [ ] Packages are called explicitly by namespace (`package::function()`)
 - [ ] Unused `library()` / `import` calls removed
-- [ ] Notebooks were restarted and run top to bottom before archiving
-- [ ] For Quarto/R Markdown: the **source** file is archived, not only rendered output
+- [ ] For dynamic documents (R Markdown, Quarto, Jupyter Notebook): the **source** file is archived, not only the rendered output
+- [ ] Jupyter notebooks were restarted and run top to bottom before archiving
 
 ## Before you submit
 

@@ -20,7 +20,7 @@ analytical code sharing for transparency and reproducibility.* EcoEvoRxiv.
 
 The paper presents the four guidelines, the evidence for why they are needed,
 and "How To" boxes for each letter, with a pre-TADA and post-TADA code
-comparison. A checklist in several languages is provided in Supplementary
+comparison. Checklists in several languages are provided in Supplementary
 Figure S1.
 
 Companion site: <https://eivimeycook.github.io/TADA/>
@@ -70,6 +70,16 @@ at each stage of publication, and how to start a code club.
 - **Patel, B., Soundarajan, S., Ménager, H. & Hu, Z. (2023).** *Making
   Biomedical Research Software FAIR: Actionable Step-by-step Guidelines with a
   User-support Tool.* Scientific Data 10: 557. <https://doi.org/10.1038/s41597-023-02463-x>
+- **Brun, J. et al. (2025).** *Enabling data-driven collaborative and
+  reproducible environmental synthesis science.* Methods in Ecology and
+  Evolution 16: 1061–1074. Figure 3 shows a good project folder structure.
+  <https://doi.org/10.1111/2041-210X.70036>
+- **Lortie, C. J., Vargas Poulsen, C., Brun, J. & Kui, L. (2022).** *Tabular
+  strategies for metadata in ecology, evolution, and the environmental
+  sciences.* Ecology and Evolution 12: e9245. <https://doi.org/10.1002/ece3.9245>
+- **Buckley, Y. M. et al. (2025).** *Using dynamic documents to mend cracks in
+  the reproducible research pipeline.* Journal of Ecology 113: 270–274.
+  <https://doi.org/10.1111/1365-2745.14454>
 
 Other useful resources cited in our code review paper ([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}) are the CodeRefinery guide to
 reproducible research (<https://coderefinery.github.io/reproducible-research/>)
@@ -155,7 +165,7 @@ Use these if you need to persuade a co-author, a supervisor or an editor.
 | Tool | What for |
 |---|---|
 | **`here`** ([Müller & Bryan 2020]{.tada-cite data-key="muller-bryan-2020"}) | Relative file paths; see [Transferable](#transferable-paths) |
-| **`renv`** ([Ushey & Wickham 2023]{.tada-cite data-key="ushey-2023"}) | Project-level package environments; replaces `packrat`. Beyond the scope of TADA. |
+| **`renv`** ([Ushey & Wickham 2019]{.tada-cite data-key="ushey-2019"}) | Project-level package environments; replaces `packrat`. Beyond the scope of TADA. |
 | **`groundhog`** ([Simonsohn & Gruson 2023]{.tada-cite data-key="simonsohn-2023"}) | Load packages as they were on a given date. Beyond the scope of TADA. |
 | **`styler`** ([Müller & Walthert 2020]{.tada-cite data-key="muller-walthert-2020"}) | Reformat code to a standard style (tidyverse, Google) |
 | **`testthat`** ([Wickham 2011]{.tada-cite data-key="wickham-2011"}) | Unit testing |

@@ -12,8 +12,8 @@
   blank, and fill them in on acceptance.
 -->
 
-Associated manuscript: <AUTHORS> (<YEAR>), *<JOURNAL>*.
-<PREPRINT OR ARTICLE DOI>
+Associated manuscript: <AUTHORS> (<YEAR>), <TITLE>, *<JOURNAL>*.
+<PREPRINT OR ARTICLE DOI, IF AVAILABLE>
 
 ## Abstract
 
@@ -67,8 +67,8 @@ Key packages:
   - <package>   v<version>   <what it is used for>
   - <package>   v<version>   <what it is used for>
 
-<Full environment in `session_info.txt`, produced with `sessionInfo()` in R or
-`session_info` in Python.>
+<Full environment in `session_info.txt` (produced with `sessionInfo()` in R or
+`session_info` in Python), or in a lock file such as `renv.lock`.>
 
 <!-- State whether and how large language models were used in code generation. -->
 LLM use: <none / describe>

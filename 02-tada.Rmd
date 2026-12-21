@@ -44,21 +44,22 @@ All the figures below come from the TADA paper ([Ivimey-Cook et al. 2025b]{.tada
 | Journals in ecology & evolutionary biology with code-sharing policies | 15% in 2015, rising to **88% in 2024** | [Mislan et al. 2016]{.tada-cite data-key="mislan-2016"}; [Culina et al. 2020]{.tada-cite data-key="culina-2020"}; [Ivimey-Cook et al. 2025a]{.tada-cite data-key="ivimey-cook-2025-policy"} |
 | Articles in the field with open code | **5–35%**, depending on the study | [Culina et al. 2020]{.tada-cite data-key="culina-2020"}; [Kimmel et al. 2023]{.tada-cite data-key="kimmel-2023"}; [Maitner et al. 2024]{.tada-cite data-key="maitner-2024"}; [Kellner et al. 2025]{.tada-cite data-key="kellner-2025"}; [Sánchez-Tójar et al. 2025]{.tada-cite data-key="sanchez-tojar-2025"}; [Cooper & the BES Data and Code Hackathon Group 2026]{.tada-cite data-key="cooper-2026"} |
 | Archived R files in Harvard Dataverse failing to run without error | **74%**, falling to 56% after automated cleaning | [Trisovic et al. 2022]{.tada-cite data-key="trisovic-2022"} |
-| Scripts in species distribution and abundance papers that did not run, or ran with errors | **93%** | [Kellner et al. 2025]{.tada-cite data-key="kellner-2025"} |
+| Species distribution and abundance papers with data and code whose code did not run | **73%** | [Kellner et al. 2025]{.tada-cite data-key="kellner-2025"} |
 | Meta-analyses that could be computationally reproduced using the shared data and code | between **27%** (every result matching exactly) and **73%** (half of results within 10%) | [Kambouris et al. 2024]{.tada-cite data-key="kambouris-2024"} |
 
 ::: {.tada-wiki}
 Two notes on reading this table. The 88% comes from a sample of 95 journals
-(84 of 95; [Ivimey-Cook et al. 2025a]{.tada-cite data-key="ivimey-cook-2025-policy"}), not from every journal in the field. The 93% is the share of the
-497 papers surveyed that did not come with working code, and it includes papers that shared no
-code at all. [Kellner et al. 2025]{.tada-cite data-key="kellner-2025"} found that only 7% of the 497 papers
-(27% of the 133 they tested) came with code that ran without errors.
+(84 of 95; [Ivimey-Cook et al. 2025a]{.tada-cite data-key="ivimey-cook-2025-policy"}), not from every journal in the field. The 73% is a share of the
+133 papers whose data and code [Kellner et al. 2025]{.tada-cite data-key="kellner-2025"} tested; the
+other 27% had code that ran without errors, which is the "Functional" figure in the cascade
+below. Counting all 497 papers they surveyed, including those that shared no code, only 7%
+came with code that ran without errors.
 :::
 
 ::: {.tada-figure}
-![](assets/figures/fig-cascade.png){alt="Funnel diagram: published articles narrow to 5-35% with available code, then 7-26% of those are functional, then 27-73% of functional code is reproducible."}
+![](assets/figures/fig-cascade.png){alt="Funnel diagram: published articles narrow to 5-35% with available code; 27% of articles sharing code have functional code; and 27-73% of articles sharing data and code have reproducible results."}
 
-<p class="tada-figure-caption"><strong>The code-sharing cascade.</strong> Reproducible results depend on code that is available (shared with the article) and functional (runs without error). Figure 1 from [Ivimey-Cook et al.]{.tada-cite data-key="ivimey-cook-2025-tada"}</p>
+<p class="tada-figure-caption"><strong>The code-sharing cascade.</strong> Computationally reproducible results depend on code that is available (shared with the article) and functional (runs without error). The range of percentages represents the lowest and highest percentages in data aggregated from the studies cited in the figure. Figure 1 from [Ivimey-Cook et al.]{.tada-cite data-key="ivimey-cook-2025-tada"}</p>
 :::
 
 Journal policy has changed a lot over the past decade, but practice has been
@@ -95,8 +96,8 @@ runs in what order.]{.tada-gloss}
 
 ::: {.tada-card .a2}
 [A]{.tada-letter} [Annotated](#annotated){.tada-word}
-[**Comments inside the code**, or code embedded in R Markdown or Quarto alongside
-descriptive text, explaining what each chunk does, why it is needed and where
+[**Comments inside the code**, or code embedded in a dynamic document (R Markdown,
+Quarto or Jupyter Notebook) alongside descriptive text, explaining what each chunk does, why it is needed and where
 its output appears in the paper.]{.tada-gloss}
 :::
 :::
@@ -146,7 +147,7 @@ Transferable deliberately goes further.
 ::: {.tada-note}
 All four rows come from the TADA paper, where we wrote that Transferable "corresponds to the FAIR principle of
 interoperability... and extends it"; Available "corresponds to the FAIR
-principles of both Findable... and Accessible"; Documented "corresponds to...
+principles of both Findable... and Accessible"; Documented "corresponds to
 the FAIR principle of Reusable... and Findable (the provision of rich
 metadata)"; and Annotated, "similar to documentation, corresponds to the FAIR
 principle of Reusable... but rather than describing the code 'externally',
@@ -155,8 +156,8 @@ therefore share one FAIR principle (Reusable). The only difference is whether
 the description sits outside the code (a README) or inside it (comments).
 :::
 
-**Transferable is broader than Interoperable.** Interoperability means anyone
-can open and use your code. Transferability also requires that it *runs* on
+**Transferable is broader than Interoperable.** Interoperability means the file
+is in a standard format that others can read. Transferability also requires that it *runs* on
 someone else's machine and operating system, which is where hard-coded file
 paths cause problems.
 
@@ -189,3 +190,5 @@ SPSS syntax `.sps` files, for instance, pass.
 - Reading it for the first time: [Transferable](#transferable)
 - Want the checklist, not the reasoning: [Start here](#quickstart-checklist)
 - Preparing for a journal data editor: [The SORTEE guidelines](#sortee)
+- Teaching TADA, or want the checklist in another language: Figure S1 in the TADA
+  paper's supplementary material has checklists in several languages ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"})

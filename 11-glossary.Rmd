@@ -64,8 +64,8 @@ links to it.
 
 [Chunk]{#gloss-chunk data-match="chunk|chunks"}
 :   A block of code that does one job, usually with a heading comment saying what
-    it does. In R Markdown and Quarto it is a code block between fences; in
-    Jupyter it is called a cell. See [Annotated](#annotated).
+    it does. In a [dynamic document](#gloss-dynamic-document) it is a code block
+    between fences (R Markdown and Quarto) or a cell (Jupyter). See [Annotated](#annotated).
 
 [Code review]{#gloss-code-review data-match="code review"}
 :   Checking and evaluating each other's code, either formally during peer
@@ -152,6 +152,13 @@ links to it.
     others are. Code and READMEs have to be anonymised for it. See
     [Anonymising for double-blind review](#available-anonymous).
 
+[Dynamic document]{#gloss-dynamic-document data-match="dynamic document|R Markdown|Quarto|Jupyter"}
+:   A single file that combines code, its output and descriptive text, such as
+    an R Markdown, Quarto or Jupyter Notebook file. When the file is re-run, the
+    output updates with the code. It is one of the two routes to annotated code;
+    the other is comments in a plain script. Archive the source file as well as
+    any rendered copy. See [Dynamic documents](#annotated-dynamic).
+
 [Embargo]{#gloss-embargo data-match="embargo|embargoes"}
 :   A period during which a deposit is archived but not yet made public, for
     example to protect sensitive data or until the paper is published. Many
@@ -211,7 +218,9 @@ links to it.
 
 [Lockfile]{#gloss-lockfile data-match="lockfile|lock file|renv.lock"}
 :   A file written by an environment manager (for example `renv.lock`) that
-    records the exact version of every package a project uses.
+    records the exact version of every package a project uses. A README can
+    refer to it instead of listing the packages. See
+    [The README](#documented-readme).
 
 [MCMC]{#gloss-mcmc data-match="MCMC"}
 :   Markov chain Monte Carlo, a family of stochastic sampling methods, common in

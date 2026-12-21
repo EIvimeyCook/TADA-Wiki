@@ -30,7 +30,9 @@ You can provide a **combined README** covering both code and data metadata, or
 **two separate READMEs**, one for code and one for data. Metadata for data
 should describe the data files, the variables and their units of measurement
 ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}); see
-[Data & code sharing](#sharing-metadata) for the full list.
+[Data & code sharing](#sharing-metadata) for the full list, and
+[Lortie et al. 2022]{.tada-cite data-key="lortie-2022"} for more on metadata for
+data.
 
 ### What must be in it {.unlisted .unnumbered}
 
@@ -39,21 +41,21 @@ paper ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}):
 
 | Field | Detail |
 |---|---|
-| **Manuscript** | The title **and abstract** of the manuscript the code is associated with |
+| **Manuscript** | A **complete citation** of the manuscript the code is associated with, including its DOI if available, along with the title **and abstract** |
 | **Authors & contact** | Authors, with an email address for correspondence. *May be anonymised during peer review* to adhere to double-blind policies |
 | **Funders** | Any relevant funders |
 | **Software** | Language and **version number**, e.g. R v4.5.2 |
-| **Packages** | Important libraries or packages used, **with version numbers**, e.g. ggplot2 v4.0.2. Can also be supplied as a separate text file listing every loaded package and version, from `sessionInfo()` in R or `session_info.show()` in Python (from the `session-info` package) |
+| **Packages** | Any libraries or packages used, **with version numbers**, e.g. ggplot2 v4.0.2. Can also be supplied as a separate text file listing every loaded package and version, from `sessionInfo()` in R or `session_info.show()` in Python (from the `session-info` package). If you have a [lock file](#gloss-lockfile), for example from `renv`, you can refer to that instead |
 | **Licence** | A mention of the code-specific licence |
 | **Data location** | Where the relevant data are, ideally with a **PID** |
 | **File contents** | What each file contains |
 | **Run order** | The order in which the code should be run |
-| **Runtime** | Whether the code takes a long time to run, especially for computing-intensive processes |
+| **Runtime** | Whether the code takes a long time to run, especially for computationally intensive processes |
 | **Inputs & outputs** | What data the code requires to run, and what data it produces, if any |
 
 Versions matter because different software or package versions can produce
-different results. For example, base R's `sample()` changed after v3.6.0, and
-dplyr's `distinct()` function changed after v0.4.0, each giving different results
+different results. For example, base R's `sample()` changed in v3.6.0, and
+dplyr's `distinct()` function changed in v0.5.0, each giving different results
 ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}). List
 versions in the README, and also state the packages central to the analysis,
 with versions, in the manuscript itself
@@ -243,7 +245,7 @@ year and your name, so fill those in.
 
 **Add a licence file.** Decide which licence fits your project using
 <https://choosealicense.com/>, copy its text, and save it in your project next to
-the code as a `LICENSE` file, the name GitHub looks for
+the code as a licence file, named `LICENSE` or `LICENSE.md` so that GitHub finds it
 ([GitHub Docs n.d.]{.tada-cite data-key="github-licensing"}).
 
 **Let the repository do it.** Some repositories, such as **Zenodo**, let you
@@ -290,9 +292,9 @@ Try doing all of these to make the dog happy.
 ::::
 
 - [ ] A README (`.md` or `.txt`) is at the top level of the archived project
-- [ ] It names the manuscript, authors, contact email, and funders
-- [ ] It states software and version, and key packages with versions
-- [ ] A full environment dump (`sessionInfo()` / `session_info`) is included or referenced
+- [ ] It gives a complete citation of the manuscript (with its DOI, if available), its title and abstract, the authors, a contact email, and funders
+- [ ] It states software and version, and the packages used with versions
+- [ ] A full environment dump (`sessionInfo()` / `session_info`) or a lock file is included or referenced
 - [ ] It states where the data are, with a PID if archived separately
 - [ ] It describes what each file contains
 - [ ] It gives the run order

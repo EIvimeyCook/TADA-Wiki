@@ -60,8 +60,8 @@ Condensed from the TADA guidelines.
 **Documented** — [full chapter](#documented)
 
 - [ ] A [`README.md`](#documented-readme) (or `README.txt`) sits at the top of the project
-- [ ] It names the manuscript, the authors, a contact address, and any funders
-- [ ] It lists software **and version** (e.g. R v4.5.2) and key packages **and versions** (e.g. ggplot2 v4.0.2)
+- [ ] It gives a full citation for the manuscript (with its DOI, if it has one), the authors, a contact address, and any funders
+- [ ] It lists software **and version** (e.g. R v4.5.2) and the packages used **and their versions** (e.g. ggplot2 v4.0.2), or points to a lock file that does
 - [ ] It states the licence
 - [ ] It says where the data are, ideally with their own DOI
 - [ ] It says what each file is, what order to run things in, what the code needs and what it produces
@@ -71,7 +71,7 @@ Condensed from the TADA guidelines.
 
 **Annotated** — [full chapter](#annotated)
 
-- [ ] Code is broken into labelled chunks (blocks of code that do one job, each with a heading comment)
+- [ ] Code is broken into labelled chunks (blocks of code that do one job, each with a heading comment), in a script or a [dynamic document](#annotated-dynamic) such as R Markdown, Quarto or Jupyter Notebook
 - [ ] Each chunk says *what* it does, *why*, and *which* result it produces ([examples](#annotated-chunks))
 - [ ] Signposts point at the manuscript ("produces Figure 3B", "Table 2, column 4")
 

@@ -1,9 +1,9 @@
 # [A]{.k-a2} — Annotated {#annotated}
 
 ::: {.tada-key}
-**Annotation** means adding comments **within each code file** (with `#` in R and
-Python), or embedding code in an **R Markdown or Quarto** document alongside
-descriptive text. It helps a reader both *understand* your archived code
+**Annotation** means adding comments **within each code file** (with a hash
+symbol, `#`, in R and Python), or embedding code in a **dynamic document** (R
+Markdown, Quarto or Jupyter Notebook) alongside descriptive text. It helps a reader both *understand* your archived code
 (transparency) and *run* it (functionality and reproducibility).
 :::
 
@@ -112,11 +112,13 @@ above are not documented as sections by Posit.
 In RStudio these appear in the document outline, so a reader can move around a
 600-line script from the sidebar instead of scrolling.
 
-## Literate alternatives {#annotated-literate}
+## Dynamic documents {#annotated-dynamic}
 
-Instead of commenting a plain script, you can **embed the code in a document
-alongside descriptive text**. We list this as an alternative route to annotated
-code.
+[]{#annotated-literate}Instead of commenting a plain script, you can **embed the
+code in a dynamic document**: a single file that combines code, its output and
+descriptive text, such as R Markdown, Quarto or Jupyter Notebook. In the TADA paper
+we list this as an alternative route to annotated code
+([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}).
 
 ::: {.tabset}
 
@@ -232,7 +234,7 @@ Try doing all of these to make the dog happy.
 - [ ] Object names are interpretable by someone who did not write the code
 - [ ] Packages are called explicitly by namespace (`package::function()`)
 - [ ] Unused `library()` / `import` calls have been removed
-- [ ] If using a notebook: it has been restarted and run top to bottom before archiving
-- [ ] If using Quarto or R Markdown: the **source** file is archived, not only the rendered output
+- [ ] If using a dynamic document (R Markdown, Quarto or Jupyter Notebook): the **source** file is archived, not only the rendered output
+- [ ] If using a Jupyter notebook: it has been restarted and run top to bottom before archiving
 
 **Next:** [Data & code sharing](#data-sharing), on the wider practices around TADA.

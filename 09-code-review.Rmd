@@ -270,9 +270,9 @@ Python code against PEP 8, with `black`
 reformatting. Supported styles include Google and tidyverse in R, and PEP 8 in
 Python.
 
-Literate formats (R and Python Markdown, Quarto, and Jupyter Notebook or
+Dynamic documents (R and Python Markdown, Quarto, and Jupyter Notebook or
 JupyterLab) show code in chunks that are much easier to read when accompanied
-by descriptive comments. See [Annotated](#annotated-literate).
+by descriptive comments. See [Annotated](#annotated-dynamic).
 
 ### Structure {.unlisted .unnumbered}
 

@@ -13,9 +13,9 @@ And when code is shared, it often fails to run. Of over 9,000 R files archived i
 Harvard Dataverse, [**74% failed to run without error**]{.tada-cite data-key="trisovic-2022"},
 and **56%** still failed after automated cleaning (removing local file paths
 and fixing library installation and loading). A study of species distribution
-and abundance papers abandoned its reproducibility assessment because
-[**93% of scripts**]{.tada-cite data-key="kellner-2025"} either did not run or
-ran with errors.
+and abundance papers abandoned its reproducibility assessment because the code
+did not run in [**73% of papers**]{.tada-cite data-key="kellner-2025"} that
+shared data and code.
 
 One reason is that researchers are rarely taught how to archive analytical code.
 The resources that do exist are written largely for *software developers*, not
@@ -26,7 +26,9 @@ guidelines aimed at that gap. This
 wiki expands them into a working reference and adds the practices that go with
 them: metadata, licences, repository choice, the data and code quality control
 guidelines from SORTEE (the Society for Open, Reliable, and Transparent Ecology
-and Evolutionary Biology), and code review.
+and Evolutionary Biology), and code review. The TADA paper points readers here
+for help with using and teaching the guidelines
+([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}).
 
 ## The four principles {.unnumbered}
 
@@ -96,8 +98,8 @@ those tools help, they are mentioned as optional.
 This wiki draws on three sources, linked by DOI below.
 
 - **Ivimey-Cook, E. R., Culina, A., Dimri, S., Grainger, M. J., Kar, F.,
-  Lagisz, M., Moran, N. P., Nakagawa, S., Roche, D. G., Tattan, S.,
-  Sánchez-Tójar, A., Windecker, S. M., & Pick, J. L.** (2025b). *TADA! Simple guidelines
+  Lagisz, M., Moran, N. P., Nakagawa, S., Roche, D. G.,
+  Sánchez-Tójar, A., Tattan, S., Windecker, S. M., & Pick, J. L.** (2025b). *TADA! Simple guidelines
   to improve analytical code sharing for transparency and reproducibility.*
   EcoEvoRxiv. <https://doi.org/10.32942/X2D93K> (preprint; not yet peer
   reviewed).

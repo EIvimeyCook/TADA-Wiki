@@ -8,8 +8,8 @@ reproduced here rather than completed by guesswork.
 ## The source papers {#references-sources}
 
 **Ivimey-Cook, E. R., Culina, A., Dimri, S., Grainger, M. J., Kar, F.,
-Lagisz, M., Moran, N. P., Nakagawa, S., Roche, D. G., Tattan, S.,
-Sánchez-Tójar, A., Windecker, S. M., & Pick, J. L.** (2025b). *TADA! Simple guidelines
+Lagisz, M., Moran, N. P., Nakagawa, S., Roche, D. G., Sánchez-Tójar, A.,
+Tattan, S., Windecker, S. M., & Pick, J. L.** (2025b). *TADA! Simple guidelines
 to improve analytical code sharing for transparency and reproducibility.*
 EcoEvoRxiv. <https://doi.org/10.32942/X2D93K> (Preprint, posted 2025-08-02;
 version 3 posted 2026-09-15; not yet peer reviewed.)
@@ -101,6 +101,11 @@ Sánchez Reyes, L. L., et al.** (2023). *Not just for programmers: How GitHub
 can accelerate collaborative and reproducible research in ecology and
 evolution.* Methods in Ecology and Evolution 14: 1364–1380.
 <https://doi.org/10.1111/2041-210X.14108>
+
+**Brun, J., Lyon, N. J., Chen, A., Slette, I., De La Rosa, G., Caselle, J. E.,
+et al.** (2025). *Enabling data-driven collaborative and reproducible
+environmental synthesis science.* Methods in Ecology and Evolution 16:
+1061–1074. <https://doi.org/10.1111/2041-210X.70036>
 
 **Buckley, Y. M., Bardgett, R., Gordon, R., Iler, A., Mariotte, P., Ponton, S.,
 & Hector, A.** (2025). *Using dynamic documents to mend cracks in the
@@ -340,6 +345,10 @@ for big science of science studies.* Scientometrics 101: 1535–1551.
 Software Engineering SE-8: 437–439.
 <https://doi.org/10.1109/TSE.1982.235579>
 
+**Lortie, C. J., Vargas Poulsen, C., Brun, J., & Kui, L.** (2022). *Tabular
+strategies for metadata in ecology, evolution, and the environmental sciences.*
+Ecology and Evolution 12: e9245. <https://doi.org/10.1002/ece3.9245>
+
 **Lowenberg, D.** (2021). *Doing it right: A better approach for software & data.* Dryad blog, 8 February 2021.
 <https://blog.datadryad.org/2021/02/08/doing-it-right-a-better-approach-for-software-amp-data/>
 
@@ -436,7 +445,7 @@ Computational Biology 20: e1012375.
 
 **Sánchez-Tójar, A., Bezine, A., Purgar, M., & Culina, A.** (2025).
 *Code-sharing policies are associated with increased reproducibility potential
-of ecological findings.* Peer Community Journal 5.
+of ecological findings.* Peer Community Journal 5: e37.
 <https://doi.org/10.24072/pcjournal.541>
 
 **Sandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E.** (2013). *Ten simple
@@ -480,6 +489,9 @@ study on research code quality and execution.* Scientific Data 9: 60.
 (2022). *Packrat: A dependency management system for projects and their R
 package dependencies.*
 <https://cran.r-project.org/package=packrat>
+
+**Ushey, K., & Wickham, H.** (2019). *renv: Project environments.*
+<https://cran.r-project.org/package=renv>
 
 **Ushey, K., & Wickham, H.** (2023). *renv: Project environments.*
 <https://cran.r-project.org/package=renv>
