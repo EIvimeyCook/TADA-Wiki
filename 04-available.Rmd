@@ -37,7 +37,9 @@ The same goes for similar platforms such as **Codeberg**, **Bitbucket** and
 You do not have to choose. **Develop on GitHub and archive on Zenodo.** Link
 the repository to Zenodo and create a release on GitHub. Zenodo copies that
 release and creates a DOI for it. See
-<https://help.zenodo.org/docs/profile/linking-accounts/>.
+<https://help.zenodo.org/docs/profile/linking-accounts/>. You can also link
+GitHub to Figshare; see
+<https://info.figshare.com/user-guide/how-to-connect-figshare-with-your-github-account/>.
 :::
 
 ## Where to archive {#available-where}

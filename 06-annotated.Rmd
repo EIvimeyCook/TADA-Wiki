@@ -90,7 +90,7 @@ Some comment markers create **collapsible sections** in the editor, which make a
 file easier to read and navigate. They help most in long scripts.
 
 - **`#####`** or **`#----`** in RStudio
-- **`#%%`** in VS Code or Spyder (Python IDEs)
+- **`#%%`** in VS Code or Spyder (a Python IDE)
 
 ::: {.tada-wiki}
 In RStudio, a section marker needs a label before the trailing dashes or hashes,

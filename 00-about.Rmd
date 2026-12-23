@@ -11,7 +11,7 @@ and code sharing still lags behind data sharing
 ([Ivimey-Cook et al. 2025a]{.tada-cite data-key="ivimey-cook-2025-policy"}).
 And when code is shared, it often fails to run. Of over 9,000 R files archived in the
 Harvard Dataverse, [**74% failed to run without error**]{.tada-cite data-key="trisovic-2022"},
-and **56%** still failed after automated cleaning (removing local file paths
+and **56%** still failed after automated cleaning (removing absolute file paths
 and fixing library installation and loading). A study of species distribution
 and abundance papers abandoned its reproducibility assessment because the code
 did not run in [**73% of papers**]{.tada-cite data-key="kellner-2025"} that
