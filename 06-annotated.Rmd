@@ -34,6 +34,9 @@ top of the file saying what the whole script does and what it produces.
 A header answers "what is this file for?" in a few lines, before the reader
 reaches the first chunk.
 
+This is a simplified version of the caterpillar example, with the model and the figure in one
+script. The [worked README](#documented-readme) splits them into two.
+
 ## Annotate chunks, not lines {#annotated-chunks}
 
 **Annotate code chunks, not every line.** Line-by-line annotation is possible,

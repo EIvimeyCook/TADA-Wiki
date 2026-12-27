@@ -194,8 +194,8 @@ document can be very helpful for data editors and future readers
 code, data and outputs connect.
 
 ::: {.tada-tip}
-**Say what was checked.** If your journal does quality control, the guidelines
-suggest saying so in the data and code availability section, for example: *"Data and code were checked from Stage 1-4 of the SORTEE guidelines for Data and Code Quality Control"*. Say where a check could not be performed, whether because of proprietary
+**Say what was checked.** If your journal does quality control, the
+guidelines suggest, as advice to journals, that the data and code availability section should state this, for example: *"Data and code were checked from Stage 1-4 of the SORTEE guidelines for Data and Code Quality Control"*. Say where a check could not be performed, whether because of proprietary
 software, sensitive data or computationally expensive analyses.
 :::
 

@@ -39,6 +39,12 @@ it has another. Many IDEs infer the language from the extension, so without
 `.R` an IDE may not recognise the file as R and may refuse to run it until it
 is re-saved. Use the language's own extension.
 
+::: {.tada-wiki}
+The SORTEE guidelines list `.txt` as an acceptable format for code
+([Pick et al. 2026]{.tada-cite data-key="pick-2026"}), but the language's own
+extension is easier to run.
+:::
+
 **If your language does not use a standard file type**, apply this test: *can
 the resulting file be opened by a text editor?* SPSS syntax `.sps` files, for
 example, can be read in a text editor, so they pass.
@@ -113,8 +119,14 @@ the top of your project by looking for a `.Rproj` file (or a `.git` folder):
 ```r
 raw     <- read.csv(here::here("data", "raw", "caterpillar_data.csv"))
 clean   <- here::here("data", "processed", "caterpillar_clean.csv")
-figure  <- here::here("output", "figures", "fig3_abundance.png")
+figure  <- here::here("output", "figures", "fig1_abundance.png")
 ```
+
+::: {.tada-wiki}
+Do not rely on the `.git` folder alone, because people who download your archive
+will not have it. Include a `.Rproj` file, or an empty file called `.here`, in the
+top folder.
+:::
 
 **Use both.** We recommend RStudio projects and `here` together, because they
 make code as transferable as possible across operating systems ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}).
@@ -131,7 +143,9 @@ other people run your code on other systems.
 #### Python {.unlisted .unnumbered}
 
 **Use `pyprojroot`** ([Chen 2023]{.tada-cite data-key="chen-2023"}), the Python counterpart to `here`, which builds
-file paths relative to the project directory regardless of operating system:
+file paths relative to the project directory regardless of operating system. Install
+it once by running `python -m pip install pyprojroot` in a terminal (on some computers the command is
+`python3`):
 
 ```python
 import pandas
@@ -143,9 +157,10 @@ raw = pandas.read_csv(pyprojroot.here("data/raw/caterpillar_data.csv"))
 ::: {.tada-wiki}
 `pyprojroot` finds the top of your project by looking for a marker file or
 folder, such as `requirements.txt`, `pyproject.toml` or `.git` (see its
-[README](https://github.com/chendaniely/pyprojroot)). If your project has none
-of these, add an empty file called `.here` to the top folder and archive it
-with everything else.
+[README](https://github.com/chendaniely/pyprojroot)). People who download your
+archive will not have the `.git` folder, so if that is the only marker, or you
+have none, add an empty file called `.here` to the top folder and archive it with
+everything else.
 :::
 
 **Work inside the project directory.** If you run Python from within the

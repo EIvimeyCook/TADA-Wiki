@@ -55,7 +55,7 @@ Condensed from the TADA guidelines.
 
 - [ ] Code is deposited in an [immutable repository](#available-where) (files stay fixed after publishing) that gives it a persistent identifier such as a DOI (Zenodo, Figshare, …)
 - [ ] The DOI is **[cited in the manuscript text and reference list](#available-cite)**
-- [ ] If the code was developed on GitHub, a release (a fixed, labelled snapshot of the code) has been created and linked to Zenodo or Figshare, since [GitHub is not an archive](#available-github) and does not produce DOIs
+- [ ] If the code was developed on GitHub, the repository has been linked to Zenodo or Figshare and then a release (a fixed, labelled snapshot of the code) created, since [GitHub is not an archive](#available-github) and does not produce DOIs
 
 **Documented** — [full chapter](#documented)
 
@@ -78,7 +78,7 @@ Condensed from the TADA guidelines.
 **Before you submit** — [full chapter](#code-review)
 
 - [ ] Someone else (a colleague or co-author) has run the whole project from a clean copy of the folder, successfully (if you work alone, do this yourself; see the Wiki Tip below this checklist)
-- [ ] A [seed](#sortee-common-failures) is set before anything that uses random numbers: `set.seed()` in R, `random.seed()` in Python, with a separate one for NumPy (SORTEE; not a TADA requirement)
+- [ ] A [seed](#sortee-common-failures) is set before anything that uses random numbers: `set.seed()` in R, `random.seed()` in Python (SORTEE; not a TADA requirement). For NumPy, see the Wiki Tip in [Common failures at each stage](#sortee-common-failures)
 
 ### Data {.unlisted .unnumbered}
 
@@ -116,8 +116,8 @@ chapter, where every point is explained in full.
 ::: {.tada-wiki}
 The most useful check on this page is to **download your own archived deposit
 into a fresh, empty folder, ideally on a different machine, and run it.** It catches the failures the SORTEE guidelines group under
-[Stage 5](#sortee): wrong paths, missing packages and missing files ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). It
-will not catch [Stage 6](#sortee) failures, such as stochasticity and version sensitivity.
+[Stage 5](#sortee-common-failures): wrong paths, missing packages and file names that do not match ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). It
+will not catch [Stage 6](#sortee-common-failures) failures, such as stochasticity and version sensitivity.
 Those need a seed and a documented environment.
 :::
 
@@ -135,11 +135,12 @@ a reader can see the order and purpose of every file without asking you.
 MyProject/
 ├── README.md                 <- start here: what this is, how to run it
 ├── LICENSE                   <- how others may use the code
+├── session_info.txt          <- software and package versions
 ├── MyProject.Rproj           <- or requirements.txt for Python
 ├── data/
 │   ├── raw/                  <- never edited by any script
 │   │   └── caterpillar_data.csv
-│   └── processed/            <- written by 01_, read by 02_
+│   └── processed/            <- written by 01_, read by 02_ and 03_
 │       └── caterpillar_clean.csv
 ├── R/                        <- or scripts/, or src/
 │   ├── 01_clean_data.R
@@ -149,7 +150,7 @@ MyProject/
 │   └── utils.R
 └── output/
     ├── figures/
-    └── models/               <- saved model objects for slow fits
+    └── models/               <- saved model objects
 ```
 
 Two conventions do most of the work.
@@ -169,7 +170,7 @@ SORTEE guidelines ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}, Stage 6)
 |---|---|---|
 | `setwd("C:/Users/Ed/Desktop/MyProject/data/raw")` | The path exists on exactly one computer | Open the project through its `.Rproj` file, or start Python inside the project folder, and build paths with `here()` / `pyprojroot` (packages you install; see [Transferable](#transferable-paths)) |
 | Code shared as a `.pdf` or `.docx` | Copying and pasting code can change characters such as apostrophes, alter white space, or add line numbers and headers, causing errors that are hard to spot | Save as `.R` / `.py`; see [Transferable](#transferable-filetype) |
-| No `set.seed()` before a simulation or MCMC run | Results change every run, so nobody can tell a real mismatch from noise | Set a seed at the top of each independently runnable section; see the example in [The SORTEE guidelines](#sortee-common-failures) |
+| No `set.seed()` before a simulation or MCMC run | Results change every run, so nobody can tell a real mismatch from noise | Set a seed at the top of each independently runnable section; see the example in [Common failures at each stage](#sortee-common-failures) |
 
 ## The README {#quickstart-readme}
 
@@ -194,20 +195,30 @@ Zenodo is free and a sensible default if you are unsure where to deposit
 occasionally, so check [Zenodo's help](https://help.zenodo.org/) if something
 looks different.
 
-**Is your code on GitHub?** You can link the repository to Zenodo and make a
-release instead of uploading files yourself; see [Available](#available-github).
+**Before you start:**
 
-**Need the DOI for your manuscript or README first?** You can [reserve one](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/)
-while the upload is still a draft. Once you have an account (step 1), start a new
-upload, answer **No** when asked if you already have a DOI, and choose
-**Get a DOI now!** Add the DOI to your README, then make the `.zip` and add it to
-the same draft (step 2). The link starts working once you publish.
+- **Is your journal double-blind?** Read
+  [Anonymising for double-blind review](#available-anonymous) first. Until the
+  paper is accepted, keep your name and contact details out of the README, the
+  `LICENSE` file, the code and the upload form.
+- **Is your code on GitHub?** You can link the repository to Zenodo and make a
+  release instead of uploading files yourself, unless your paper is under
+  double-blind review. See [Available](#available-github) for how, and what to
+  check first.
+- **Do you need the DOI for your manuscript or README first?** You can
+  [reserve one](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/).
+  After step 1, start a new upload, answer **No** when asked if you already have
+  a DOI, and choose **Get a DOI now!** Save the draft, add the DOI to your README,
+  then carry on from step 2. The link starts working once you publish.
+
+**Then:**
 
 1. Make a free account at <https://zenodo.org>. You can log in with ORCID or GitHub.
-2. Make a `.zip` of your whole project folder, then choose **New upload** and add it. [Zenodo does not support folders](https://support.zenodo.org/help/en-gb/1-upload-deposit/74-can-i-upload-folders-directories), so files uploaded one by one lose their folder structure and the relative paths in your code stop working.
-3. Fill in the details: the upload type (**Software** for code), a title, the authors, a description, and a **licence**. If you are archiving data and code together, add a licence for each ([Zenodo accepts more than one](https://help.zenodo.org/docs/deposit/describe-records/licenses/)) and say in the README which covers what.
-4. Choose **Publish**. This normally makes the files public straight away, so if you do not want that before the paper is accepted, leave the upload as a draft or restrict access to it for now (see [how to do it on Zenodo](#available-anonymous)). Treat the files as permanent from this point. To fix a mistake in the files, create a **New version**, which gets its own DOI.
-5. Copy the DOI from the record page. Zenodo gives you two: a version-specific DOI for exactly this upload, and a base DOI that always points to the latest version. See [Available](#available-cite) for which to cite.
+2. **Make a copy of your project folder and work in the copy**, so your originals stay safe. From the copy, take out anything that must not be public: [restricted data](#available-sensitive), passwords, and hidden files or folders such as `.git`, `.Rhistory`, `.RData` and `.Renviron` (but keep `.here` if your project uses one). To see hidden files, press Cmd+Shift+. in Finder on a Mac, or choose *View → Show → Hidden items* in File Explorer on Windows.
+3. Make a `.zip` of the copy. Choose **New upload**, or open your saved draft if you reserved a DOI, and add the `.zip`. [Zenodo does not support folders](https://support.zenodo.org/help/en-gb/1-upload-deposit/74-can-i-upload-folders-directories), so files uploaded one by one lose their folder structure and the relative paths in your code stop working.
+4. Fill in the details: the upload type (**Software** for code), a title, the authors, a description, and a **licence**. Zenodo starts with CC BY 4.0, which suits data, so change it to a code licence such as MIT if you are archiving code. If you are archiving data and code together, add a licence for each ([Zenodo accepts more than one](https://help.zenodo.org/docs/deposit/describe-records/licenses/)) and say in the README which covers what.
+5. Choose **Publish**. This normally makes the files public straight away, so if you do not want that before the paper is accepted, leave the upload as a draft or restrict access to it for now (see [how to do it on Zenodo](#available-anonymous)). Treat the files as permanent from this point. To fix a mistake in the files, create a **New version**, which gets its own DOI.
+6. Copy the DOI from the record page. Zenodo gives you two: a version-specific DOI for exactly this upload, and a base DOI that always points to the latest version. See [Available](#available-cite) for which to cite.
 :::
 
 ## What happens next {#quickstart-next}
@@ -220,8 +231,8 @@ the same draft (step 2). The link starts working once you publish.
 If your target journal has a **data editor**, someone will check your deposit
 against criteria similar to those in the [SORTEE guidelines](#sortee)
 ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}).
-The guidelines set out six stages, ranging from whether the code is archived
-under a licence to whether the results reproduce. Read that chapter to
+The guidelines set out six stages, ranging from whether the data and code are
+archived under licences to whether the results reproduce. Read that chapter to
 understand what will be checked when your submission is assessed.
 
 If your journal has no data editor, the checks still matter. They fall to you

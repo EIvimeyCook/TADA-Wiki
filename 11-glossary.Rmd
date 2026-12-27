@@ -214,7 +214,7 @@ links to it.
 
 [Licence]{#gloss-licence data-match="licence|license|licensing|licensed"}
 :   A statement of what others may legally do with your code or data. Without
-    one, others cannot lawfully reuse it, even if they can see it. See
+    one, others usually cannot lawfully reuse it, even if they can see it. See
     [The licence](#documented-licence).
 
 [Lockfile]{#gloss-lockfile data-match="lockfile|lock file|renv.lock"}

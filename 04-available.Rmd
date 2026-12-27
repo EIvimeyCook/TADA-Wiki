@@ -42,6 +42,16 @@ GitHub to Figshare; see
 <https://info.figshare.com/user-guide/how-to-connect-figshare-with-your-github-account/>.
 :::
 
+::: {.tada-wiki}
+Linking to Zenodo needs a
+[public repository](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content),
+and each release is archived automatically. Before you make the repository public,
+check that neither its files nor its history hold anything restricted or secret;
+deleting a file does not remove it from the history. Do not use this route during
+double-blind review; see
+[Anonymising for double-blind review](#available-anonymous).
+:::
+
 ## Where to archive {#available-where}
 
 You need a repository that is **immutable**, **free to access** and assigns a
@@ -69,7 +79,7 @@ each service's documentation.
 **Supplementary material is not archiving.** The SORTEE guidelines say that
 data should not be provided only as supplementary material attached to the
 article online, because it has no globally unique persistent identifier and may
-not be open and accessible ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). The same goes for code. Everything must go in a public repository.
+not be open and accessible ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). The same goes for code. Both must go in a public repository, except for data that cannot be shared openly (see [Sensitive data and embargoes](#available-sensitive)).
 :::
 
 ::: {.tada-wiki}
@@ -164,6 +174,13 @@ cannot run without restricted data is still worth archiving openly, because it
 documents exactly what was done.
 :::
 
+::: {.tada-wiki}
+**Check for restricted data in other files.** A real sample of restricted data is
+restricted too. Saved model objects, such as `.rds` files, often contain the data
+they were fitted to, and notebook outputs can show rows of data. Check these
+before you archive them, and use simulated data where you need an example.
+:::
+
 Describe the restriction, and how to get legitimate access, in both the data
 availability statement and the README.
 
@@ -206,9 +223,16 @@ current help pages before relying on any of these options.
 ::: {.tada-warn}
 **These tools anonymise the record, not your files.** Before sharing anything
 for review, check the files themselves: names and emails in the README, author
-lines and comments in the code, file paths such as `C:/Users/yourname/`,
-institution names in file or folder names, and the author field of any
-document or notebook.
+lines and comments in the code, your name in the `LICENSE` file, file paths such
+as `C:/Users/yourname/`, institution names in file or folder names, the author
+field of any document or notebook, and hidden files or folders such as `.git` and
+`.Rhistory`.
+:::
+
+::: {.tada-wiki}
+**After acceptance.** Putting your name back in the README or `LICENSE` changes
+the files, so publish them as a new version and cite that version's DOI in the
+final manuscript.
 :::
 
 ::: {.tada-wiki}
@@ -240,7 +264,7 @@ Try doing all of these to make the dog happy.
 - [ ] The version-specific DOI corresponds to the code that produced the published results
 - [ ] The DOI is cited in the manuscript text **and** the reference list
 - [ ] Data and code are in the same archived project where possible; where not, each README points to the other
-- [ ] If developed on GitHub: a release was created and linked to Zenodo or Figshare
+- [ ] If developed on GitHub: the repository was linked to Zenodo or Figshare, and then a release was created
 - [ ] Nothing exists only as supplementary material attached to the article
 - [ ] Any restricted data have a documented access route
 - [ ] For double-blind review: an anonymised copy or anonymous link is available, and the files themselves have been checked for names, emails and personal file paths

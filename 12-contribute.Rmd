@@ -4,7 +4,7 @@ You are welcome to add to this wiki. If you have a worked example, a missing
 topic, a language-specific tip or a correction, this is how to add it.
 
 ::: {.tada-key}
-Copy the page template, write your page, add its filename to `_bookdown.yml`,
+Fork the repository, copy the page template, write your page, add its filename to `_bookdown.yml`,
 run `Rscript render.R`, and open a pull request. For a small fix, use the
 **Edit this page** link instead. It is in the right-hand sidebar of every
 chapter on a wide screen.
@@ -12,7 +12,11 @@ chapter on a wide screen.
 
 ## Make a page {#contribute-page}
 
-1. **Copy the template.**
+1. **Get your own copy.** Fork the
+   [repository](https://github.com/EIvimeyCook/TADA-Wiki) on GitHub, clone your
+   fork to your computer, and work from inside that folder.
+
+2. **Copy the template**, in a terminal or your file browser.
 
    ```bash
    cp templates/page-template.Rmd 14-my-page.Rmd
@@ -22,27 +26,30 @@ chapter on a wide screen.
    example of everything this wiki uses: the callouts, the R/Python tabs, the
    before/after blocks, a checklist and the house style. Replace its contents with your own.
 
-2. **Start with a level-1 heading and an ID**, so other pages can link to it:
+3. **Start with a level-1 heading and an ID**, so other pages can link to it:
 
    ```markdown
    # My page {#my-page}
    ```
 
-3. **Register the file** in `_bookdown.yml`, in the position where you want it to
+4. **Register the file** in `_bookdown.yml`, in the position where you want it to
    appear. Keep `13-references.Rmd` last.
 
-4. **Build and check.**
+5. **Build and check.**
 
    ```bash
    Rscript render.R
    ```
+
+   The build needs R, a few R packages and Pandoc, which comes with RStudio. If
+   anything is missing, the script says what to install.
 
    Open `docs/index.html`. If you cited anything, add it to
    `13-references.Rmd`, alphabetically by first author, and give it an entry
    in `assets/tada-citations.js` so the hover card works. Cite it in the text
    as `[Author Year]{.tada-cite data-key="author-year"}`.
 
-5. **Open a pull request** saying what you added and where it came from.
+6. **Open a pull request** saying what you added and where it came from.
    Commit only the source files: `docs/` is not tracked, and the site is
    rebuilt and published automatically once the change is merged.
 

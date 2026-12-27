@@ -85,7 +85,7 @@ Judging a match:
   significance hold, and do intervals match within one significant figure?
 - **Percentage error** (Hardwicke et al. 2021) —
   `PE = (new − original) / original × 100`.
-  Non-existent at 0; **minor** between 0 and 10; **major, and not
+  Ignore the sign. Non-existent at 0; **minor** between 0 and 10; **major, and not
   reproducible**, at 10 or above.
 
 - [ ] Any mismatch is explained (software version, stochasticity, figure

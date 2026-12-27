@@ -188,6 +188,7 @@ Use these if you need to persuade a co-author, a supervisor or an editor.
 | **`pyprojroot`** ([Chen 2023]{.tada-cite data-key="chen-2023"}) | Relative file paths; the `here` equivalent |
 | **`poetry`** ([Eustace 2023]{.tada-cite data-key="eustace-2023"}) | Dependency management and packaging. Beyond the scope of TADA. |
 | **`pipenv`** ([Pipenv Maintainer Team 2023]{.tada-cite data-key="pipenv-2023"}) | Reproducible environments. Beyond the scope of TADA. |
+| **`conda`** ([conda contributors 2026]{.tada-cite data-key="conda-2026"}) | Environment and package management; supports other languages too. Beyond the scope of TADA. |
 | **`pycodestyle`** ([Rocholl 2022]{.tada-cite data-key="rocholl-2022"}) | PEP 8 style checking |
 | **`pytest`** ([Okken 2022]{.tada-cite data-key="okken-2022"}) | Unit testing |
 | **`luigi`** ([The Luigi Authors 2023]{.tada-cite data-key="luigi-authors-2023"}) | Pipeline management |

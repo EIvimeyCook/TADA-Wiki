@@ -91,11 +91,13 @@ well as in the README (see [Documented](#documented-readme)). Our code review
 paper suggests `citation()` in R, which usually includes the version, and
 `setuptools` in Python. A full list of everything used, including packages for
 cleaning and tidying, can go elsewhere, such as an associated `.R` or `.py`
-file. A `session_info.txt` from `sessionInfo()` (see
-[Documented](#documented-readme)) or, if you use an environment manager, its
-lockfile (`renv.lock` or `conda-lock`) also works.
+file.
 
 ::: {.tada-wiki}
+For the full list, a `session_info.txt` from `sessionInfo()` (see
+[Documented](#documented-readme)) also works, as does the lockfile from an
+environment manager, such as `renv.lock` or the one `conda-lock` writes.
+
 `packageVersion()` in R and the `session-info` package in Python give versions
 directly, and so does `importlib.metadata.version("package")` in the standard library.
 :::
@@ -129,7 +131,7 @@ failures from the data editor's side:
   environment
 - spelling mistakes
 - local or absolute file paths that do not exist on the reviewer's machine
-- missing files, or filenames in the code that do not match the archived files
+- filenames in the code that do not match the archived files
 - variable names in the code that do not match those in the data files
 - a missing code chunk
 
@@ -141,6 +143,11 @@ Share the data with the code wherever possible, so the code can be fully
 re-run. If the data cannot be shared, provide simulated data or a data snippet
 instead. Where re-running would take a long time, as with some Bayesian models,
 provide the model outputs too ([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}).
+
+::: {.tada-wiki}
+If your data are restricted, check that a data snippet or saved model does not
+give them away; see [Sensitive data and embargoes](#available-sensitive).
+:::
 
 ::: {.tada-wiki}
 Run it in a **fresh session**, from a **fresh download**, in a **new folder**.
@@ -236,7 +243,7 @@ should sit well within the reported credible interval.
 The SORTEE guidelines are stricter than this. They expect exact reproduction in
 most cases, treat any unexplained deviation as a failure, and allow a tolerance
 only when the code metadata says why results may differ (Stage 6; see
-[The SORTEE guidelines](#sortee-common-failures)). So when you share code, set
+[Common failures at each stage](#sortee-common-failures)). So when you share code, set
 seeds and say in the README where, and why, results might not match exactly.
 :::
 
