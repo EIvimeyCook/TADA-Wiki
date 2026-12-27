@@ -48,14 +48,14 @@ and tips in early career and beyond.* PLOS Biology 17: e3000246.
 reproducible research.* Bulletin of the Ecological Society of America 102: e01801.
 <https://doi.org/10.1002/bes2.1801>
 
+**Apptainer** (n.d.). *Apptainer (formerly Singularity).* Accessed 3 October 2026.
+<https://apptainer.org/>
+
 **Archmiller, A. A., Johnson, A. D., Nolan, J., Edwards, M., Elliott, L. H.,
 Ferguson, J. M., Iannarilli, F., Vélez, J., Vitense, K., Johnson, D. H., &
 Fieberg, J.** (2020). *Computational reproducibility in The Wildlife Society's
 flagship journals.* The Journal of Wildlife Management 84: 1012–1017.
 <https://doi.org/10.1002/jwmg.21855>
-
-**Apptainer** (n.d.). *Apptainer (formerly Singularity).* Accessed 3 October 2026.
-<https://apptainer.org/>
 
 **autopep8 contributors** (n.d.). *autopep8: A tool that automatically formats Python code to conform to the PEP 8 style guide.* GitHub. Accessed 3 October 2026.
 <https://github.com/hhatto/autopep8>
@@ -144,12 +144,12 @@ Scientific Data 8: 108. <https://doi.org/10.1038/s41597-021-00892-0>
 **Chen, D.** (2023). *pyprojroot: Project-oriented workflow in Python.*
 <https://pypi.org/project/pyprojroot/>
 
+**choosealicense.com** (n.d.). *Licenses.* GitHub. Accessed 3 October 2026.
+<https://choosealicense.com/licenses/>
+
 **Chue Hong, N. P., Katz, D. S., Barker, M., Lamprecht, A.-L., Martinez, C.,
 Psomopoulos, F. E., et al.** (2022). *FAIR Principles for Research Software
 (FAIR4RS Principles).* Zenodo. <https://doi.org/10.15497/RDA00068>
-
-**choosealicense.com** (n.d.). *Licenses.* GitHub. Accessed 3 October 2026.
-<https://choosealicense.com/licenses/>
 
 **Chure, G.** (2022). *gchure/reproducible_research: A template repository for
 how I structure my scientific research.* GitHub.
@@ -177,6 +177,9 @@ availability of code in ecology: A call for urgent action.* PLOS Biology 18:
 e3000763.
 <https://doi.org/10.1371/journal.pbio.3000763>
 
+**The Dataverse Project** (n.d.). *Dataset + File Management.* Dataverse User Guide, v6.12. Accessed 3 October 2026.
+<https://guides.dataverse.org/en/latest/user/dataset-management.html>
+
 **Di Tommaso, P., Chatzou, M., Floden, E. W., Barja, P. P., Palumbo, E., &
 Notredame, C.** (2017). *Nextflow enables reproducible computational
 workflows.* Nature Biotechnology 35: 316–319.
@@ -186,9 +189,6 @@ workflows.* Nature Biotechnology 35: 316–319.
 Gleeson, P., et al.** (2017). *Toward standard practices for sharing computer
 code and programs in neuroscience.* Nature Neuroscience 20: 770–773.
 <https://doi.org/10.1038/nn.4550>
-
-**The Dataverse Project** (n.d.). *Dataset + File Management.* Dataverse User Guide, v6.12. Accessed 3 October 2026.
-<https://guides.dataverse.org/en/latest/user/dataset-management.html>
 
 **Eustace, S.** (2023). *Poetry: Python dependency management and packaging
 made easy.*
@@ -352,6 +352,10 @@ Ecology and Evolution 12: e9245. <https://doi.org/10.1002/ece3.9245>
 **Lowenberg, D.** (2021). *Doing it right: A better approach for software & data.* Dryad blog, 8 February 2021.
 <https://blog.datadryad.org/2021/02/08/doing-it-right-a-better-approach-for-software-amp-data/>
 
+**The Luigi Authors** (2023). *luigi: Workflow management, task scheduling and
+dependency resolution.*
+<https://github.com/spotify/luigi>
+
 **Ma, C., & Chang, G.** (2007). *Retraction for Ma and Chang, structure of the
 multidrug resistance efflux transporter EmrE from Escherichia coli.*
 Proceedings of the National Academy of Sciences 104: 3668.
@@ -395,7 +399,7 @@ Communications 14: 1788.
 <https://doi.org/10.1038/s41467-023-37039-1>
 
 **National Academies of Sciences, Engineering, and Medicine** (2019).
-*Understanding reproducibility and replicability.* In: *Reproducibility and
+*Reproducibility.* In: *Reproducibility and
 Replicability in Science.* National Academies Press (US).
 <https://doi.org/10.17226/25303>
 
@@ -473,10 +477,6 @@ Amstat News, pp. 21–22.
 for writing clean code.* No Starch Press.
 <https://nostarch.com/beyond-basic-stuff-python>
 
-**The Luigi Authors** (2023). *luigi: Workflow management, task scheduling and
-dependency resolution.*
-<https://github.com/spotify/luigi>
-
 **Touchon, J. C., & McCoy, M. W.** (2016). *The mismatch between current
 statistical practice and doctoral training in ecology.* Ecosphere 7: e01394.
 <https://doi.org/10.1002/ecs2.1394>
@@ -520,7 +520,8 @@ conclusions: A critique of Hofmann et al. (2015).* Meta-Psychology 4: 4.
 
 This wiki is a synthesis and does not present original findings. Where it
 extends beyond the source papers — worked examples, comparison tables,
-checklists, reviewer scripts — that material is shown in a **Wiki Tip** box.
+checklists, reviewer scripts — that material is shown in a **Wiki Tip** box, or
+introduced with one.
 Corrections are welcome; see [Contribute](#contribute).
 
 The three source papers are linked by DOI above, in

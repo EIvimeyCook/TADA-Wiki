@@ -44,8 +44,8 @@ Two further points from the guidelines ([Pick et al. 2026]{.tada-cite data-key="
   waste.
 - Published results are often **not described in enough detail to be included in
   a meta-analysis**. Archiving the data lets a synthesist re-analyse them to get
-  the information they need, which substantially increases the evidence
-  available for synthesis.
+  the information they need, which can substantially increase the data available
+  for synthesis.
 
 ## Vocabulary {#sharing-glossary}
 
@@ -102,7 +102,9 @@ software and operating systems.
 **Prefer simple text-based formats.** `.csv`, `.tsv` and `.txt` are the most
 interoperable formats.
 
-All verdicts below are from the SORTEE guidelines ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}).
+The verdicts below are from the SORTEE guidelines ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}),
+apart from the `.sav` example, which is explained in the Wiki Tip below the
+table.
 
 | Format | Verdict |
 |---|---|
@@ -115,8 +117,8 @@ All verdicts below are from the SORTEE guidelines ([Pick et al. 2026]{.tada-cite
 | `.pdf`, `.docx` | **Never.** Prone to error when copy-pasted, and cannot be readily imported into statistical programs. |
 
 ::: {.tada-wiki}
-This table is about **data** files. SPSS stores data in `.sav` files, which are
-proprietary. Its `.sps` files are syntax (code) files, which
+This table is about **data** files. We added the `.sav` example: SPSS
+stores data in `.sav` files, which are proprietary. Its `.sps` files are syntax (code) files, which
 [Transferable](#transferable-filetype) treats as passing because they open in a
 text editor. `.txt` works the other way: a preferred format for data, but code
 saved as `.txt` may not run in an IDE until it is re-saved with its language's

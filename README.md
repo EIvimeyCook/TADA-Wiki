@@ -80,7 +80,7 @@ The wiki is a synthesis of three papers:
 Where the wiki extends beyond these papers, with worked examples, comparison
 tables, checklists and the reviewer's script, that material is the wiki's own
 rather than a finding of the papers. Practical advice of this kind is flagged in
-a **Wiki Tip** box, and claims from the papers are cited inline. That separation is
+a **Wiki Tip** box, or introduced with one, and claims from the papers are cited inline. That separation is
 the sourcing rule for contributors.
 
 Every claim taken from the source papers, or from other published work, is

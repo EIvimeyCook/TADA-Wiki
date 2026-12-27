@@ -7,7 +7,7 @@ bookdown::bs4_book:
   includes:
     in_header: "assets/head.html"
     after_body: "assets/foot.html"
-  # Drives the "View source" / "Edit this page" links in the page footer.
+  # Drives the "View source" / "Edit this page" links in the right-hand sidebar.
   repo:
     base: https://github.com/EIvimeyCook/TADA-Wiki
     branch: main

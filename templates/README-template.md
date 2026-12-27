@@ -8,8 +8,9 @@
   Replace everything in <ANGLE BRACKETS>, delete what does not apply, and
   delete these comments before archiving.
 
-  Under double-blind review you may leave the Contact and Funding sections
-  blank, and fill them in on acceptance.
+  Under double-blind review, leave out anything that identifies you: the
+  authors and any preprint link in the citation, and the Contact and Funding
+  sections. Fill them in on acceptance.
 -->
 
 Associated manuscript: <AUTHORS> (<YEAR>), <TITLE>, *<JOURNAL>*.
@@ -40,6 +41,7 @@ separately, give the persistent identifier:>
 
   DOI: <https://doi.org/...>
   Files: <name and one-line description of each data file>
+  Folder: <where to put the data files so that the code finds them>
 
 <If any data are derived from other sources — other articles, online
 databases — say which, and cite them.>
@@ -75,9 +77,9 @@ LLM use: <none / describe>
 
 ## How to run
 
-<Say how the project should be opened: open `<project>.Rproj` in RStudio;
-activate the virtual environment; open the folder in VS Code. This matters —
-it is what makes the relative file paths resolve.>
+<Say how the project should be opened: open `<project>.Rproj` in RStudio, or
+open the folder in VS Code. This matters: it is what makes the relative file
+paths resolve. If you use a Python virtual environment, say how to activate it.>
 
 Run the scripts in this order:
 

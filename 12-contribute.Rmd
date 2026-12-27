@@ -6,7 +6,8 @@ topic, a language-specific tip or a correction, this is how to add it.
 ::: {.tada-key}
 Copy the page template, write your page, add its filename to `_bookdown.yml`,
 run `Rscript render.R`, and open a pull request. For a small fix, use the
-**Edit this page** link in the footer of any chapter instead.
+**Edit this page** link instead. It is in the right-hand sidebar of every
+chapter on a wide screen.
 :::
 
 ## Make a page {#contribute-page}
@@ -50,7 +51,7 @@ run `Rscript render.R`, and open a pull request. For a small fix, use the
 ::: {.tada-warn}
 **Keep what the papers say apart from what you are adding.** Cite anything from
 a source paper by author and year, and put your own practical advice in a
-**Wiki Tip** box (`::: {.tada-wiki}`), as this wiki does throughout. That way
+**Wiki Tip** box (`::: {.tada-wiki}`), or introduce it with one. That way
 readers can check every claim.
 :::
 

@@ -57,9 +57,16 @@ to the lines of code that produced it.
 Before
 
 ```r
-model1 <- glm(caterpillar_count ~ habitat, family = poisson, data = filtered_data)
+model1 <- glm(
+  caterpillar_count ~ habitat,
+  family = poisson,
+  data = filtered_data
+)
 summary(model1)
-boxplot(caterpillar_count ~ habitat, data = filtered_data)
+boxplot(
+  caterpillar_count ~ habitat,
+  data = filtered_data
+)
 ```
 
 Nothing tells a reader what is being run, why, or what it produces. There is no
@@ -71,15 +78,25 @@ After
 
 ```r
 ##### Caterpillar abundance model #####
-# Run a Poisson generalised linear model to test whether caterpillar
-# abundance differs between habitats (habitat D already removed as
-# erroneous). Produces the numbers in Results, "Caterpillar abundance".
-model1 <- glm(caterpillar_count ~ habitat, family = poisson, data = filtered_data)
+# Run a Poisson generalised linear model
+# to test whether caterpillar abundance
+# differs between habitats (habitat D
+# already removed as erroneous).
+# Produces the numbers in Results,
+# "Caterpillar abundance".
+model1 <- glm(
+  caterpillar_count ~ habitat,
+  family = poisson,
+  data = filtered_data
+)
 summary(model1)
 
 ##### Figure 1 #####
-# Caterpillar counts by habitat, shown as Figure 1.
-boxplot(caterpillar_count ~ habitat, data = filtered_data)
+# Counts by habitat, shown as Figure 1.
+boxplot(
+  caterpillar_count ~ habitat,
+  data = filtered_data
+)
 ```
 :::
 ::::
@@ -147,7 +164,7 @@ combines code, its output and descriptive text in one document
 <https://eivimeycook.github.io/TADA/>.
 
 The [SORTEE guidelines](#sortee) add that presenting everything in one
-self-contained Markdown or Quarto document is **very helpful for data editors
+self-contained Markdown or Quarto document can be **very helpful for data editors
 and future readers**
 ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}; [Buckley et al. 2025]{.tada-cite data-key="buckley-2025"}), because it shows how the
 code, the data and the outputs connect.
@@ -196,10 +213,10 @@ paper ([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}) we ide
 namespace, using relative file paths, removing redundant packages, and writing
 code with clear subheadings, intuitive comments and interpretable object names.
 
-Tools such as `styler` (R) and `pycodestyle` (Python) can enforce a consistent
+Tools such as `styler` (R) and `pycodestyle` (Python) can help keep a consistent
 style; [Writing reviewable code](#review-reviewable) covers them.
 
-::: {.tada-note}
+::: {.tada-wiki}
 Style is not annotation. A neatly formatted script with no comments still fails
 the Annotated test. Comments and signposting matter more than layout.
 :::

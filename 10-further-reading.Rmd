@@ -120,6 +120,11 @@ and Daniël Lakens' chapter on computational reproducibility
   *Operationalizing the CARE and FAIR Principles for Indigenous data futures.*
   Scientific Data 8: 108. <https://doi.org/10.1038/s41597-021-00892-0>
 
+::: {.tada-wiki}
+We added Carroll et al. (2020), which introduces the CARE principles. The SORTEE
+guidelines cite the 2021 paper.
+:::
+
 ## The evidence base {#reading-evidence}
 
 Use these if you need to persuade a co-author, a supervisor or an editor.
@@ -192,6 +197,11 @@ Use these if you need to persuade a co-author, a supervisor or an editor.
 | **`importlib.metadata`** (Python standard library) | The installed version of a package, for example `importlib.metadata.version("pandas")` |
 | `session_info` (from the `session-info` package) | The environment section of your README |
 
+::: {.tada-wiki}
+We added `importlib.metadata`, which is not mentioned in the source papers. It
+comes with Python, so there is nothing to install.
+:::
+
 ### Environments & pipelines {.unlisted .unnumbered}
 
 These tools are beyond the scope of TADA, but worth using if you have the
@@ -228,7 +238,7 @@ A curated list of pipeline tools: <https://github.com/pditommaso/awesome-pipelin
 | Linking GitHub to Figshare | <https://info.figshare.com/user-guide/how-to-connect-figshare-with-your-github-account/> |
 | Dryad | <https://datadryad.org/> |
 | Software Heritage | <https://www.softwareheritage.org/> |
-| Open Science Framework (for review links, not archiving; see [Available](#available-where)) | <https://osf.io/> |
+| Open Science Framework (for review links on registrations, not for archiving code; see [Available](#available-where)) | <https://osf.io/> |
 | Choosing a repository ([Harvard Longwood Medical Area Research Data Management Working Group 2023]{.tada-cite data-key="harvard-2023"}) | <https://doi.org/10.5281/zenodo.10651775> |
 | RStudio projects: getting started | <https://docs.posit.co/ide/user/ide/get-started/> |
 
@@ -238,7 +248,7 @@ A curated list of pipeline tools: <https://github.com/pditommaso/awesome-pipelin
   Evolutionary Biology. Runs code clubs for SORTEE members
   ([SORTEE n.d.]{.tada-cite data-key="sortee-code-club"}).
   <https://www.sortee.org/>
-- **Code Refinery**, training in reproducible research practices.
+- **CodeRefinery**, training in reproducible research practices.
   <https://coderefinery.org/>
 
 Missing something that belongs here? See [Contribute](#contribute).

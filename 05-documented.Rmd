@@ -78,8 +78,13 @@ software versions.
 
 ### A worked README {.unlisted .unnumbered}
 
-Below is a filled-in version of the fields above. The template is at
+::: {.tada-wiki}
+The README below is our own made-up example, with the fields above filled in.
+It shows the version you would archive after acceptance. For double-blind
+review, leave out the authors, preprint link, contact details and funding. The
+blank template is at
 [`templates/README-template.md`](templates/README-template.md).
+:::
 
 ::: {.tada-note}
 **Generate the README instead of writing it.** The TADA paper points to [READMEBuilder](https://github.com/EIvimeyCook/READMEBuilder) ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}), an R package with a built-in Shiny app that walks you through the fields above and writes a `README.md`. It covers project metadata, per-column data summaries, a directory map, script run order, detected package versions, and separate code and data licences. Install with `pak::pak("EIvimeyCook/READMEBuilder")`, then run `build_readme()`.
@@ -88,7 +93,8 @@ Below is a filled-in version of the fields above. The template is at
 ````markdown
 # Code for: Caterpillar abundance varies with habitat type
 
-Associated manuscript: Ivimey-Cook et al. (2026), *Journal of Example Ecology*.
+Associated manuscript: Name, Y., & Author, A. (2026). Caterpillar abundance
+varies with habitat type. *Journal of Example Ecology* 1: 1–10.
 Preprint: https://doi.org/10.00000/example
 
 ## Abstract
@@ -99,17 +105,16 @@ between habitats and was highest in habitat E (Poisson GLM).
 
 ## Contact
 Your Name — your.name@example.ac.uk
-(Anonymised for peer review; restored on acceptance.)
 
 ## Funding
 Example Research Council, grant ABC/123456/1.
 
 ## Data
-Archived with this project. If archived separately:
-https://doi.org/10.5281/zenodo.0000000 (`caterpillars_2024.csv`).
-150 surveys (rows) of caterpillar counts across five habitats.
+Archived with this project, in `data/raw/caterpillar_data.csv`.
+150 surveys (rows) of caterpillar counts across five habitats, collected
+May–June 2024 at Example Wood, Norfolk, UK.
 
-Variables in `caterpillars_2024.csv`:
+Variables in `caterpillar_data.csv`:
   habitat             Habitat type (A–E; D is excluded from the
                       analysis as erroneous)
   caterpillar_count   Number of caterpillars found during the survey
@@ -131,8 +136,8 @@ LLM use: none.
 ## How to run
 Open `caterpillars.Rproj` in RStudio, then run the scripts in order:
 
-  1. `R/01_clean_data.R`    reads data/raw/caterpillars_2024.csv
-                            writes data/processed/caterpillars_clean.csv
+  1. `R/01_clean_data.R`    reads data/raw/caterpillar_data.csv
+                            writes data/processed/caterpillar_clean.csv
   2. `R/02_fit_models.R`    fits the models reported in Table 2
                             writes output/models/*.rds   (~25 min)
   3. `R/03_make_figures.R`  produces Figures 2 and 3
@@ -149,7 +154,7 @@ the slow step; its outputs are saved so 03 can be re-run on its own.
   output/           Figures and saved model objects.
 ````
 
-::: {.tada-note}
+::: {.tada-wiki}
 That README gives the total runtime, identifies the slow step and says whether
 its output is cached. It also shows which script makes each figure and explains
 that `data/processed/` can be deleted and regenerated. A reader does not need to
@@ -178,8 +183,7 @@ it is the same question about the data files.
 Code with **no licence** is not open code. Without one, others are legally
 restricted from using, sharing or modifying what you archived, even though they
 can see it ([GitHub Docs n.d.]{.tada-cite data-key="github-licensing"}).
-Omitting a licence is a common documentation failure. The code is visible but
-cannot lawfully be reused.
+The code is visible but cannot lawfully be reused.
 :::
 
 The documentation must name a licence that says how others can use, modify and
@@ -215,8 +219,14 @@ Other permissive options include **BSD 2-Clause**, **BSD 3-Clause**, and
 **GPL v3.0**, for example, derivative works must carry the same licence, and any
 changes to the source code must be listed.
 
-Choose a copyleft licence when you want derivatives to stay open. Some journals require a specific licence on archiving. The
+Some journals require a specific licence on archiving. The
 **Journal of Statistical Software** requires a GPL.
+
+::: {.tada-wiki}
+Choose a copyleft licence when you want derivatives to stay open. If you are
+submitting to the Journal of Statistical Software, note that it also accepts
+[GPL-compatible licences](https://www.jstatsoft.org/authors).
+:::
 
 #### Data licences {.unlisted .unnumbered}
 
@@ -275,7 +285,7 @@ policy is the case to watch for.
 The SORTEE guidelines require a licence for both data (Guideline 1.2) and code
 (Guideline 3.2; [Pick et al. 2026]{.tada-cite data-key="pick-2026"}), but they treat the two differently. For **data** they
 **do not recommend or enforce any specific type**, so you only have to choose
-and state one. For **code** they state a preference for **permissive code licences whenever possible** (Guideline 3.2).
+and state one. For **code** they state a preference for **permissive code licences whenever possible** (Stage 3.2).
 :::
 
 ## Checklist {#documented-checklist}

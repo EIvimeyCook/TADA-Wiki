@@ -674,6 +674,25 @@ main table th, main table td {
 
 main table tr:last-child td { border-bottom: 0; }
 
+/* Wide tables on phones: wrap one in ::: {.tada-stack} and each row becomes a
+   block, with the first cell as its heading. The two Available tables also
+   get their column names back as labels, since the header row is hidden. */
+@media screen and (max-width: 620px) {
+  .tada-stack thead, .tada-stack colgroup { display: none; }
+  .tada-stack tbody, .tada-stack tr, .tada-stack td { display: block; width: 100%; }
+  .tada-stack table tr {
+    padding: .6rem 0;
+    border-bottom: 1px solid var(--tada-line);
+  }
+  .tada-stack table tr:last-child { border-bottom: 0; }
+  .tada-stack table td { padding: .2rem .3rem; border: 0; }
+  .tada-stack-repos td:nth-child(2)::before { content: "PID: "; }
+  .tada-stack-repos td:nth-child(3)::before { content: "Immutable: "; }
+  .tada-stack-anon td:nth-child(2)::before { content: "How: "; }
+  .tada-stack-anon td:nth-child(3)::before { content: "Watch out for: "; }
+  .tada-stack td:first-child, .tada-stack td::before { font-weight: 600; }
+}
+
 /* --------------------------------------------------------------------------
    Checklists — `- [ ]` task lists get a real box
    -------------------------------------------------------------------------- */

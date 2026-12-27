@@ -45,18 +45,25 @@ GitHub to Figshare; see
 ## Where to archive {#available-where}
 
 You need a repository that is **immutable**, **free to access** and assigns a
-DOI.
+persistent identifier, usually a DOI.
 
+::: {.tada-wiki}
+The table below is our own comparison, put together from the source papers and
+each service's documentation.
+:::
+
+::: {.tada-stack .tada-stack-repos}
 | Repository | PID | Immutable | Notes |
-|---|---|---|---|
+|-----------------|-------------|-------------|---------------------------------------------------------|
 | **Zenodo** | DOI | [Yes]{.tada-yes} | Connects directly to a GitHub project. Gives a base project-level DOI (otherwise known as a concept DOI) as well as version-specific DOIs. You can choose the licence at deposit; CC BY 4.0 is the default. |
 | **Figshare** | DOI | [Yes]{.tada-yes} | General-purpose, and widely used for code and supplementary material. Like Zenodo, connects to a GitHub project and gives a base project-level DOI as well as version-specific DOIs. Assigns CC0 to datasets by default. |
 | **Dryad** | DOI | [Yes]{.tada-yes} | Data-focused, and **mandates CC0**, which is not well suited to code (see [licences](#documented-licence)). Code uploaded to Dryad as software is published on Zenodo instead ([Lowenberg 2021]{.tada-cite data-key="lowenberg-2021"}). May charge a deposit fee unless your institution or journal covers it. |
 | **Dataverse** | DOI | [Yes]{.tada-yes} | General-purpose. Published versions are fixed: editing a published dataset creates a new draft version ([Dataverse Project n.d.]{.tada-cite data-key="dataverse-guide"}). |
 | **Software Heritage** | SWHID | [Yes]{.tada-yes} | Preserves GitHub projects for long-term storage and provides PIDs as Software Hash Identifiers. |
-| **OSF** | DOI | [No]{.tada-no} | Widely used, and supports anonymised links for double-blind review, but the SORTEE guidelines note that it **does not provide file immutability**, so projects and files can be changed or deleted ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). OSF *registrations* are the exception: they are fixed once submitted and cannot be edited. Under COS's transition plan, new OSF projects cannot be created from 16 November 2026, and existing projects become read-only after 19 February 2027 ([COS](https://www.cos.io/hubfs/OSF%20Transition_Resources%20for%20Publishers%20v2.pdf)). Fine for review, but archive elsewhere. |
+| **OSF** | DOI | [No]{.tada-no} | Widely used, and supports anonymised links for double-blind review, but the SORTEE guidelines note that it **does not provide file immutability**, so projects and files can be changed or deleted ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). OSF *registrations* are different: their files are fixed once submitted, though a registration can be [updated or withdrawn](https://help.osf.io/article/330-welcome-to-registrations). New OSF projects can no longer be created (since 16 November 2026), and existing ones become read-only after 19 February 2027 ([COS](https://www.cos.io/hubfs/OSF%20Transition_Resources%20for%20Publishers%20v2.pdf)). For double-blind review, use an anonymised link to an embargoed registration; archive your code elsewhere. |
 | Domain repositories (e.g. **GenBank**) | Accession no. | [Yes]{.tada-yes} | For sequences and other domain-specific deposits. Other PID types include ARK, Handle and RRID. |
 | GitHub / GitLab / Bitbucket / Codeberg | **None** | [No]{.tada-no} | Development platforms. Use for writing code, not for archiving it. |
+:::
 
 ::: {.tada-warn}
 **Supplementary material is not archiving.** The SORTEE guidelines say that
@@ -77,12 +84,24 @@ during peer review, archive the revised code as a new version and update the
 DOI cited in the manuscript before publication.
 :::
 
+::: {.tada-wiki}
+**Zenodo's 30-day window.** For the first 30 days after publishing, Zenodo lets
+you make [minor corrections to the files](https://help.zenodo.org/docs/deposit/manage-files/)
+or [delete the record](https://help.zenodo.org/docs/deposit/manage-records/).
+After that, it only allows either in exceptional cases. For anything more than a
+small slip, publish a new version instead, so the DOI you cite always points to
+the same files.
+:::
+
 ## Cite the code in the manuscript {#available-cite}
 
 Archiving is only half of the requirement. The PID must also be cited in the
 manuscript, in the text and in the reference list, so the code can be found like
 any other cited work. The [SORTEE guidelines](#sortee) require this for both data (Guideline 1.1) and code (Guideline 3.1;
 [Pick et al. 2026]{.tada-cite data-key="pick-2026"}).
+
+Cite the DOI for the **version of the code that produced the results** in the
+manuscript ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}).
 
 ::: {.tada-wiki}
 A worked example, using the TADA paper's own example repository:
@@ -111,8 +130,9 @@ one DOI and one download, and the relative paths in your code keep working.
 
 Sometimes this is not possible: some repositories treat data and code
 differently, and Dryad's CC0-only licensing is a real constraint for code. In
-that case, archive them separately and link them in **both** READMEs. See
-[Documented](#documented).
+that case, archive them separately, link each deposit to the other and to the
+manuscript, and explain in the README how to arrange the data and code folders
+so that the code runs. See [Documented](#documented).
 
 ## Consequences of not archiving {#available-wrong}
 
@@ -154,8 +174,8 @@ code. There are two options:
 
 - **Submit anonymised data and code directly to the journal**, for example as a
   zip file.
-- **Upload to a repository that supports anonymised review links**, such as
-  Zenodo, Figshare, the Open Science Framework (OSF) or Dryad. GitHub does
+- **Upload to a repository that can be used anonymously**, such as Figshare or
+  Dryad. The Wiki Tip below explains how to do it on each platform. GitHub does
   not offer this on its own, because your username is part of every
   repository's address; use a separate anonymising service (below).
 
@@ -165,21 +185,23 @@ double-blind policies, and restored once the paper is accepted. See
 
 ### How to do it on each platform {.unlisted .unnumbered}
 
-::: {.tada-wiki}
+::::: {.tada-wiki}
 The following summary of how each service handles anonymous review is based on
-its own help pages, checked in October 2026. Features change, so check the
+its own help pages, checked in December 2026. Features change, so check the
 current help pages before relying on any of these options.
 
+:::: {.tada-stack .tada-stack-anon}
 | Where | How | Watch out for |
-|---|---|---|
-| **Zenodo** | You can list the authors as "Anonymous", publish the record openly, and add the real authors once the paper is accepted (one of the two options the British Ecological Society [suggests](https://methodsblog.com/2023/08/23/double-anonymous-peer-review-frequently-asked-questions/)). You can [edit a published record's authors](https://help.zenodo.org/docs/deposit/manage-records/) at any time without changing its DOI. Alternatively, keep the record restricted (or as an unpublished draft) and send reviewers a [secret link](https://help.zenodo.org/docs/share/about), which works without a Zenodo account. | The BES notes that if reviewers have to *request* access to a restricted record, the request shows them your username. |
+|--------------|------------------------------------------------|--------------------------------------|
+| **Zenodo** | You can list the authors as "Anonymous", publish the record openly, and add the real authors once the paper is accepted (one of the two options the British Ecological Society [suggests](https://methodsblog.com/2023/08/23/double-anonymous-peer-review-frequently-asked-questions/)). You can [edit a published record's authors](https://help.zenodo.org/docs/deposit/manage-records/) at any time without changing its DOI. If you would rather keep the files private, still list the authors as "Anonymous", then restrict the record (or leave it as an unpublished draft) and send reviewers a [secret link](https://help.zenodo.org/docs/share/about), which works without a Zenodo account. | Restricting a record hides its files, but [its details stay public](https://help.zenodo.org/docs/about/whats-new), including the author names. The BES notes that if reviewers have to *request* access to a restricted record, the request shows them your username. |
 | **Dryad** | Tick ["Private for Peer Review"](https://blog.datadryad.org/2026/03/31/private-for-peer-review/). Reviewers get a temporary link to the dataset's title, files and README, designed for double-anonymous review. A DOI is [reserved at submission](https://blog.datadryad.org/2023/02/21/for-journals-benefits-of-our-private-for-peer-review-mode/) and goes live at publication. | The README is included, so anonymise it. The link stops working at publication and should not go in the data availability statement; use the DOI there. |
 | **Figshare** | Create a [private link](https://info.figshare.com/?p=2628). It shows the item with author information removed, lets reviewers download the files, and can be set to expire. | Anyone with the link can see the item, even before it is published. |
-| **OSF** | Create a view-only link with **Anonymize** ticked, which hides contributor names. Only admins can create one. Use a link on an embargoed [registration](https://help.osf.io/article/330-welcome-to-registrations) rather than a project. | Under COS's transition plan, new OSF projects cannot be created from 16 November 2026, existing projects become read-only after 19 February 2027, and project links will stop working once COS removes private project storage ([COS](https://www.cos.io/hubfs/OSF%20Transition_Resources%20for%20Publishers%20v2.pdf)). Registration links are not affected. |
+| **OSF** | Create a view-only link with **Anonymize** ticked, which hides contributor names. Only admins can create one. Use a link on an embargoed [registration](https://help.osf.io/article/330-welcome-to-registrations) rather than a project. | New OSF projects can no longer be created (since 16 November 2026), existing ones become read-only after 19 February 2027, and project links will stop working once COS removes private project storage ([COS](https://www.cos.io/hubfs/OSF%20Transition_Resources%20for%20Publishers%20v2.pdf)). Registration links are not affected. |
 | **GitHub** | Use [Anonymous GitHub](https://anonymous.4open.science) ([project page](https://github.com/tdurieux/anonymous_github)). Give it your repository and a list of terms to hide, such as your name and institution. It hides the owner and repository name, as well as the terms you list in file contents and in file and folder names. | It only hides the terms you list. It does not change your GitHub repository, so if that is public, it stays public. |
 | **Dataverse** | Create an [Anonymous Preview URL](https://guides.dataverse.org/en/latest/user/dataset-management.html) for the draft dataset. It removes author names, and other fields the installation's administrators choose, from the citation and metadata. | Only available if your Dataverse installation has set it up, and it stops working once the dataset is published. Open the link yourself first to check what shows. |
 | **The journal** | Upload an anonymised zip file with your submission. | Make sure it is the same code you will archive. |
-:::
+::::
+:::::
 
 ::: {.tada-warn}
 **These tools anonymise the record, not your files.** Before sharing anything

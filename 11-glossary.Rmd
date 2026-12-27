@@ -11,8 +11,8 @@ links to it.
 
 [Absolute path]{#gloss-absolute-path data-match="absolute path|absolute file path|local file path|hard-coded path"}
 :   A file path written out in full from the top of one computer's file system,
-    such as `C:/Users/ed/Desktop/data.csv`. Also called a local or hard-coded
-    path. It only exists on that machine, so code that uses one usually fails for
+    such as `C:/Users/Ed/Desktop/MyProject/data/raw/caterpillar_data.csv`. Also
+    called a local or hard-coded path. It only exists on that machine, so code that uses one usually fails for
     everyone else. Compare [relative path](#gloss-relative-path). See
     [Transferable](#transferable-paths).
 
@@ -200,11 +200,12 @@ links to it.
     code, such as RStudio, Positron, VS Code, PyCharm or Spyder.
 
 [Immutable]{#gloss-immutable data-match="immutable|immutability"}
-:   Cannot be changed or deleted once published. In an immutable repository,
+:   Fixed once published. In an immutable repository,
     such as Zenodo, an update creates a new version instead of overwriting the
     old one, so the exact files behind a paper stay available. GitHub and
-    ordinary OSF projects are not immutable. OSF *registrations* are fixed once
-    submitted and cannot be edited.
+    ordinary OSF projects are not immutable. The files in an OSF *registration*
+    are fixed once submitted, though the registration can be updated or
+    withdrawn.
 
 [Interoperable]{#gloss-interoperable data-match="interoperable|interoperability"}
 :   Able to be opened and used across different software and operating systems.
@@ -292,7 +293,7 @@ links to it.
 
 [Relative path]{#gloss-relative-path data-match="relative path|relative file path"}
 :   A file path written from the project folder rather than from the top of the
-    computer's file system, such as `data/raw/counts.csv`. It works on any
+    computer's file system, such as `data/raw/caterpillar_data.csv`. It works on any
     computer, wherever the project folder sits.
     Compare [absolute path](#gloss-absolute-path).
 
@@ -312,7 +313,8 @@ links to it.
 :   A number that fixes the starting point of a random number generator, so
     code that uses random numbers produces the same sequence, and the same
     results, every time it runs. Set with `set.seed()` in R or `random.seed()`
-    in Python.
+    in Python. NumPy needs its own seed; see [Common failures at each
+    stage](#sortee-common-failures).
 
 [Session info]{#gloss-session-info data-match="sessionInfo|session_info|session info"}
 :   A printout of the software environment: language version, operating system
@@ -368,7 +370,8 @@ links to it.
 
 [Zenodo]{#gloss-zenodo data-match="Zenodo"}
 :   A free repository run by CERN that archives files and gives them a DOI. Files
-    cannot be changed after publishing; to correct them you publish a new version.
+    are fixed after publishing, apart from a 30-day window for minor corrections;
+    after that, you publish a new version.
     See [Available](#available-where) and
     [Archiving on Zenodo, step by step](#quickstart-zenodo).
 

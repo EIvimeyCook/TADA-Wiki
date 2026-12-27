@@ -65,8 +65,10 @@ paths stop working ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-
 Before
 
 ```r
-setwd("C:/Users/ed/Desktop/caterpillar_paper/analysis")
-dat <- read.csv("caterpillars_2024.csv")
+setwd(
+  "C:/Users/Ed/Desktop/MyProject/data/raw"
+)
+dat <- read.csv("caterpillar_data.csv")
 ```
 
 This sets a working directory that exists on one computer, with one operating
@@ -78,7 +80,10 @@ have loaded.
 After
 
 ```r
-dat <- read.csv(here::here("data", "raw", "caterpillars_2024.csv"))
+dat <- read.csv(here::here(
+  "data", "raw",
+  "caterpillar_data.csv"
+))
 ```
 
 This works on any operating system and wherever the project folder sits, so
@@ -106,8 +111,8 @@ from the `here` package", so you do not need to load the package first. The pack
 the top of your project by looking for a `.Rproj` file (or a `.git` folder):
 
 ```r
-raw     <- read.csv(here::here("data", "raw", "caterpillars_2024.csv"))
-clean   <- here::here("data", "processed", "caterpillars_clean.csv")
+raw     <- read.csv(here::here("data", "raw", "caterpillar_data.csv"))
+clean   <- here::here("data", "processed", "caterpillar_clean.csv")
 figure  <- here::here("output", "figures", "fig3_abundance.png")
 ```
 
@@ -132,8 +137,16 @@ file paths relative to the project directory regardless of operating system:
 import pandas
 import pyprojroot
 
-raw = pandas.read_csv(pyprojroot.here("data/raw/caterpillars_2024.csv"))
+raw = pandas.read_csv(pyprojroot.here("data/raw/caterpillar_data.csv"))
 ```
+
+::: {.tada-wiki}
+`pyprojroot` finds the top of your project by looking for a marker file or
+folder, such as `requirements.txt`, `pyproject.toml` or `.git` (see its
+[README](https://github.com/chendaniely/pyprojroot)). If your project has none
+of these, add an empty file called `.here` to the top folder and archive it
+with everything else.
+:::
 
 **Work inside the project directory.** If you run Python from within the
 project folder, you do not need local file paths.
@@ -160,9 +173,15 @@ one project directory and write every path relative to the top of it.
 
 ::: {.tada-note}
 Whichever method you choose, **say so in the documentation**. Someone opening
-your project needs to know they should open the `.Rproj` file, or activate a
-virtual environment, before running anything. See
+your project needs to know they should open the `.Rproj` file or the project
+folder, and activate any virtual environment, before running anything. See
 [Documented](#documented).
+:::
+
+::: {.tada-tip}
+**Ask a colleague to run the code on their machine** before you archive it. The
+TADA paper suggests this as a check that the code is Transferable
+([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}).
 :::
 
 ## Beyond TADA: environments and pipelines {#transferable-beyond}
@@ -210,7 +229,7 @@ Try doing all of these to make the dog happy.
 - [ ] No `setwd()` (R) or `os.chdir()` (Python) anywhere in the code
 - [ ] No absolute paths (`/Users/…`, `C:/…`, `~/Dropbox/…`)
 - [ ] Paths are built with `here()` / `pyprojroot`, or are relative to the project root
-- [ ] The project opens via an `.Rproj` file, a virtual environment, or by opening the folder, and this is stated in the README
+- [ ] The project opens via an `.Rproj` file or by opening the folder, and the README says so, along with any virtual environment to activate
 - [ ] The project has been copied to a different folder, ideally on a different machine, and run successfully
 
 **Next:** [Available](#available), on getting the code archived with a DOI.

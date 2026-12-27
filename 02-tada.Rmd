@@ -65,7 +65,7 @@ came with code that ran without errors.
 Journal policy has changed a lot over the past decade, but practice has been
 much slower to catch up
 ([Ivimey-Cook et al. 2025a]{.tada-cite data-key="ivimey-cook-2025-policy"}). Even
-where code is present and functional, computational reproducibility is not always possible
+where code is present and functional, computational reproducibility is not always achieved
 ([Kambouris et al. 2024]{.tada-cite data-key="kambouris-2024"}).
 
 ## The four principles {#tada-four}
@@ -110,9 +110,9 @@ project-level DOI](#gloss-project-doi) (otherwise known as a concept DOI on
 Zenodo), which always resolves to the latest version.
 
 ::: {.tada-figure}
-![](assets/figures/fig-code-example.png){alt="Side-by-side comparison of a pre-TADA and post-TADA R script, showing coloured annotations for Transferable, Available, Documented and Annotated, alongside a README file."}
+[![](assets/figures/fig-code-example.png){alt="Side-by-side comparison of a pre-TADA and post-TADA R script, showing coloured annotations for Transferable, Available, Documented and Annotated, alongside a README file."}](assets/figures/fig-code-example.png)
 
-<p class="tada-figure-caption"><strong>TADA applied to analytical code written in R.</strong> A pre-TADA script (left) and a post-TADA script (right); coloured letters mark which guideline each change addresses: Transferable (red), Available (green), Documented (purple), Annotated (blue). The code shown is generic, designed only to illustrate the guidelines. Figure 2 from [Ivimey-Cook et al.]{.tada-cite data-key="ivimey-cook-2025-tada"}</p>
+<p class="tada-figure-caption"><strong>TADA applied to analytical code written in R.</strong> A pre-TADA script (left) and a post-TADA script (right); coloured letters mark which guideline each change addresses: Transferable (red), Available (green), Documented (purple), Annotated (blue). The code shown is generic, designed only to illustrate the guidelines. Figure 2 from [Ivimey-Cook et al.]{.tada-cite data-key="ivimey-cook-2025-tada"} <a href="assets/figures/fig-code-example.png">Open the figure at full size</a>.</p>
 :::
 
 ## What TADA does not cover {#tada-scope}
@@ -161,17 +161,23 @@ is in a standard format that others can read. Transferability also requires that
 someone else's machine and operating system, which is where hard-coded file
 paths cause problems.
 
+::: {.tada-wiki}
 **Annotated is the letter most specific to research code.** FAIR is mostly
 about machines finding and parsing assets, whereas annotation is about a person
 being able to follow what the analysis did.
+:::
 
 ::: {.tada-note}
 "Reusable" has two senses. In the FAIR sense it
 means sharing code so that it is clear what can be done with it, through a
 licence and a README. In the software-development sense it means
 writing generalised, modular, tested code that runs across systems and datasets.
-TADA targets the first. If a guideline demands the second, check whether it was
-written for software.
+TADA targets the first.
+:::
+
+::: {.tada-wiki}
+If a guideline demands the second kind of reuse, check whether it was written
+for software.
 :::
 
 ## Languages {#tada-languages}

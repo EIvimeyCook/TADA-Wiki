@@ -17,8 +17,8 @@ alteration, on a different computer and operating system.*
 - [ ] No `setwd()` (R) or `os.chdir()` (Python) anywhere
 - [ ] No absolute paths (`/Users/…`, `C:/…`)
 - [ ] Paths use `here()` / `pyprojroot`, or are relative to the project root
-- [ ] The project opens via an `.Rproj` file, a virtual environment, or by opening the folder
-- [ ] How to open the project is stated in the README
+- [ ] The project opens via an `.Rproj` file or by opening the folder
+- [ ] How to open the project, and any virtual environment to activate, is stated in the README
 - [ ] Tested: copied to a different folder (ideally a different machine) and run
 
 ## A — Available
@@ -54,7 +54,7 @@ alteration, on a different computer and operating system.*
 - [ ] Every variable in every data file described, **with units**
 - [ ] A licence is chosen, stated in the README, and attached (file or repository setting)
 - [ ] Data and code licences are each appropriate to what they cover
-- [ ] Any use of large language models in code generation is disclosed
+- [ ] Any use of large language models in code generation is disclosed (SORTEE; not a TADA requirement)
 
 ## A — Annotated
 
@@ -75,7 +75,7 @@ Markdown, Quarto or Jupyter Notebook) with descriptive text.*
 
 ## Before you submit
 
-- [ ] Seeds are set (`set.seed()` / `random.seed()`) before anything stochastic
+- [ ] Seeds are set (`set.seed()` / `random.seed()`; NumPy needs its own, e.g. `numpy.random.default_rng(2024)`) before anything stochastic
 - [ ] Saved outputs archived for anything slow or proprietary, and flagged in the metadata
-- [ ] A colleague or co-author has run the whole thing from the archived files
+- [ ] A colleague or co-author has run the whole thing from a clean copy of the folder
 - [ ] Spot-checked numbers from the results section match the output

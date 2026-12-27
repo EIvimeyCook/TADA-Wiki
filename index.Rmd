@@ -63,7 +63,7 @@ a fuller explanation if you need one.
 ::: {.tada-tiles}
 ::: {.tada-tile}
 [Start here](#quickstart){.tada-tile-title}
-[The pre-submission checklist, a project layout that works and the three most common causes of failure.]{.tada-tile-text}
+[The pre-submission checklist, a project layout that works and three common causes of failure.]{.tada-tile-text}
 :::
 
 ::: {.tada-tile}
@@ -125,10 +125,10 @@ A few terms come up on almost every page. Each has a fuller entry in the
 |---|---|
 | **Repository** | A service for archiving data and code for the long term, such as Zenodo, Figshare or Dryad. This is different from a GitHub repository, which is generally used to host and manage working code. |
 | **DOI** | Digital Object Identifier: a persistent identifier for a deposit, such as `10.5281/zenodo.1234567`. The `https://doi.org/` form is its resolvable link, which you cite like a paper. |
-| **Immutable** | Cannot be changed or deleted once published. An update creates a new version rather than overwriting the old one. |
+| **Immutable** | Fixed once published, so the files behind a paper stay the same. An update creates a new version rather than overwriting the old one. |
 | **README** | A plain-text file at the top of your project that says what it is, what each file does and how to run it. |
 | **Licence** | A statement of what others may legally do with your code or data. Without one, others cannot lawfully reuse it. |
-| **Relative path** | A file path written from your project folder, such as `data/raw/counts.csv`, so it can work across different computers. |
+| **Relative path** | A file path written from your project folder, such as `data/raw/caterpillar_data.csv`, so it can work across different computers. |
 | **Data editor** | A journal editor who checks the data and code archived alongside a manuscript while it is under review. |
 
 ## Also in the wiki {.unnumbered}

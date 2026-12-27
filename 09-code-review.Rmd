@@ -18,7 +18,7 @@ manipulate, visualise and analyse your data. Using code rather than point-and-cl
 software makes analyses more transparent and reproducible, and more flexible
 because they can be tailored to a study's needs.
 
-That flexibility has a cost. **Code is more error-prone**
+That flexibility has a cost. **Code can be more error-prone**
 ([Budd et al. 1998]{.tada-cite data-key="budd-1998"}), and several high-profile
 retractions have followed coding mistakes
 ([Bolnick & Paull 2009]{.tada-cite data-key="bolnick-2009"};
@@ -142,7 +142,7 @@ re-run. If the data cannot be shared, provide simulated data or a data snippet
 instead. Where re-running would take a long time, as with some Bayesian models,
 provide the model outputs too ([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}).
 
-::: {.tada-tip}
+::: {.tada-wiki}
 Run it in a **fresh session**, from a **fresh download**, in a **new folder**.
 Anything that only works because of what is already loaded in your environment
 will fail, and that is what you are trying to find.
@@ -173,7 +173,7 @@ completion: **examine its intermediate outputs** as well. `identical()` in R and
 `numpy.array_equal()` in Python compare newly generated intermediate outputs
 with previously saved ones ([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}).
 
-::: {.tada-note}
+::: {.tada-wiki}
 This is the strongest argument for **co-author** review over external review. A
 reviewer who does not know your data cannot tell that `mass` should have been
 `mass_g`. A co-author can.
@@ -263,12 +263,15 @@ packages separate, but it does not make file paths relative on its own.
 :::
 
 For style, **`styler`** ([Müller & Walthert 2020]{.tada-cite data-key="muller-walthert-2020"}) reformats R code to a
-standard style in one command, while **`pycodestyle`** ([Rocholl 2022]{.tada-cite data-key="rocholl-2022"}) checks
-Python code against PEP 8, with `black`
+standard style, such as Google or tidyverse, in one command, while **`pycodestyle`** ([Rocholl 2022]{.tada-cite data-key="rocholl-2022"}) checks
+Python code against PEP 8.
+
+::: {.tada-wiki}
+`pycodestyle` reports problems but does not fix them. To reformat Python code
+automatically, use `black`
 ([Python Software Foundation n.d.]{.tada-cite data-key="black"}) or `autopep8`
-([autopep8 contributors n.d.]{.tada-cite data-key="autopep8"}) to do the
-reformatting. Supported styles include Google and tidyverse in R, and PEP 8 in
-Python.
+([autopep8 contributors n.d.]{.tada-cite data-key="autopep8"}).
+:::
 
 Dynamic documents (R and Python Markdown, Quarto, and Jupyter Notebook or
 JupyterLab) show code in chunks that are much easier to read when accompanied
@@ -359,9 +362,10 @@ Figshare, OSF, GitHub or Dryad, which let authors provide an **anonymised link**
 for peer review.
 
 ::: {.tada-wiki}
-Zenodo also supports anonymised review links. GitHub does not on its own: use a
-separate service such as Anonymous GitHub. OSF projects are being made
-read-only, so use a link on a registration instead. See
+Zenodo can be used too, if you list the authors as "Anonymous". GitHub does not
+offer anonymised links on its own: use a separate service such as Anonymous
+GitHub. New OSF projects can no longer be created, so use a link on a
+registration instead. See
 [Anonymising for double-blind review](#available-anonymous) for how each option
 works.
 :::
@@ -381,7 +385,7 @@ available "upon reasonable request".
 1. **Contact the corresponding author**, or, if the paper uses the MeRIT system
    ([Nakagawa et al. 2023]{.tada-cite data-key="nakagawa-2023"}), the person who conducted the analysis. A GitHub issue works well if
    there is a repository. Otherwise, email.
-2. **Rule out harmless causes** first, such as differences in R or package
+2. **Rule out harmless causes**, such as differences in R or package
    versions, or the stochasticity inherent in simulations and MCMC sampling.
 3. **Let the authors go to the journal themselves.** If there is a genuine
    error, the authors should get the chance to contact the journal and correct
@@ -442,7 +446,7 @@ So what should reviewers get?
 - **Acknowledgement via MeRIT** (Method Reporting with Initials for
   Transparency; [Nakagawa et al. 2023]{.tada-cite data-key="nakagawa-2023"}), for example: *"…mixed model with a Gaussian error distribution.
   Code was checked by E.I.C."*
-- **Co-authorship**, where the review substantially changed the project and the
+- **Co-authorship**, where the review fundamentally changed the project and the
   paper, for instance where a reviewer finds a major coding error that, once
   fixed, changes the results and conclusions.
 

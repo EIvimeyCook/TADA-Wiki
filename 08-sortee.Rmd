@@ -12,8 +12,8 @@ be checked.
 code meet minimum standards: complete, usable, documented and runnable. It is
 **not** a code review. A data editor does not critique your analytical
 techniques or review, interpret, correct or check the reliability of your code
-([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}; [Hillemann et al. 2025]{.tada-cite data-key="hillemann-2025"}). That is what
-[code review](#code-review) is for.
+([Pick et al. 2026]{.tada-cite data-key="pick-2026"}). That is what [code review](#code-review) is for
+([Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}; [Hillemann et al. 2025]{.tada-cite data-key="hillemann-2025"}).
 :::
 
 ## The six stages {#sortee-stages}
@@ -46,7 +46,8 @@ This mapping is ours, not from the SORTEE paper. The TADA paper aligns TADA
 with Stage 3 and parts of Stages 4 and 5
 ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}). The
 same four principles, applied to your data as well as your code, also cover
-much of Stage 1.
+much of Stage 1. We list 3.3 (all the code is present) under your own
+responsibility, because none of the four principles asks for it directly.
 :::
 
 | TADA | SORTEE stages |
@@ -62,7 +63,7 @@ much of Stage 1.
 The following examples are drawn from the guidelines' account of common
 problems ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}).
 
-**Stage 5, code runs.** The most frequent causes of failure are:
+**Stage 5, code runs.** Common causes of failure are:
 
 - a package or module not installed or loaded within the code
 - a missing code chunk
@@ -188,14 +189,13 @@ data editors do not check code reliability. See
 [Code review](#code-review).
 
 **4. Consider Markdown or Quarto.** Presenting everything in one self-contained
-document is very helpful for data editors and future readers
+document can be very helpful for data editors and future readers
 ([Buckley et al. 2025]{.tada-cite data-key="buckley-2025"}), because it shows how
 code, data and outputs connect.
 
 ::: {.tada-tip}
 **Say what was checked.** If your journal does quality control, the guidelines
-suggest saying so in the data and code availability section, for example: *"Data and code were checked against Stages 1–4 of the SORTEE guidelines
-for Data and Code Quality Control"*. Say where a check could not be performed, whether because of proprietary
+suggest saying so in the data and code availability section, for example: *"Data and code were checked from Stage 1-4 of the SORTEE guidelines for Data and Code Quality Control"*. Say where a check could not be performed, whether because of proprietary
 software, sensitive data or computationally expensive analyses.
 :::
 

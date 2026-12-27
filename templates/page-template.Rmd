@@ -8,7 +8,8 @@
   3. Build with `Rscript render.R` and check `docs/index.html`.
 
   The sourcing rule: separate what the source papers say from what you are
-  adding. Cite the former by author and year; put the latter in a Wiki Tip box (::: {.tada-wiki}).
+  adding. Cite the former by author and year; put the latter in a Wiki Tip box
+  (::: {.tada-wiki}), or introduce it with one.
   Delete these comments before committing.
 -->
 
@@ -75,7 +76,9 @@ One sentence on why this breaks.
 After
 
 ```r
-dat <- read.csv(here::here("data", "raw", "example.csv"))
+dat <- read.csv(here::here(
+  "data", "raw", "example.csv"
+))
 ```
 
 One sentence on why this works.
@@ -105,5 +108,6 @@ End substantial chapters with items a reader can verify in under a minute each.
 
 <!--
   Anything you cited above must be added to `13-references.Rmd`,
-  alphabetically by first author, in the existing format.
+  alphabetically by first author, in the existing format. Also add an entry to
+  `assets/tada-citations.js`, so the hover card works.
 -->

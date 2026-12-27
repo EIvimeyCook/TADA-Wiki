@@ -47,20 +47,20 @@ Condensed from the TADA guidelines.
 
 - [ ] Every script is saved with a standard code extension (`.R`, `.py`, `.cpp`, …), not inside a `.docx` or `.pdf`
 - [ ] No `setwd()` (R) or `os.chdir()` (Python) appears anywhere in the code
-- [ ] No absolute paths (`/Users/you/…`, `C:/Users/you/…`) remain; paths are [relative](#transferable-paths) (written from the project folder, e.g. `data/raw/file.csv`)
+- [ ] No absolute paths (`/Users/you/…`, `C:/Users/you/…`) remain; paths are [relative](#transferable-paths) (written from the project folder, e.g. `data/raw/caterpillar_data.csv`)
 - [ ] Data, code and materials all live in **one** project directory
 - [ ] The project runs successfully from a clean start (restart R or Python with nothing already loaded: in RStudio use *Session → Restart R* and clear the Environment pane with the broom icon; in Jupyter, restart the kernel)
 
 **Available** — [full chapter](#available)
 
-- [ ] Code is deposited in an [immutable repository](#available-where) (files can't be changed after publishing) that gives it a persistent identifier such as a DOI (Zenodo, Figshare, …)
+- [ ] Code is deposited in an [immutable repository](#available-where) (files stay fixed after publishing) that gives it a persistent identifier such as a DOI (Zenodo, Figshare, …)
 - [ ] The DOI is **[cited in the manuscript text and reference list](#available-cite)**
 - [ ] If the code was developed on GitHub, a release (a fixed, labelled snapshot of the code) has been created and linked to Zenodo or Figshare, since [GitHub is not an archive](#available-github) and does not produce DOIs
 
 **Documented** — [full chapter](#documented)
 
 - [ ] A [`README.md`](#documented-readme) (or `README.txt`) sits at the top of the project
-- [ ] It gives a full citation for the manuscript (with its DOI, if it has one), the authors, a contact address, and any funders
+- [ ] It gives a full citation for the manuscript (with its DOI, if it has one), the abstract, the authors, a contact address, and any funders
 - [ ] It lists software **and version** (e.g. R v4.5.2) and the packages used **and their versions** (e.g. ggplot2 v4.0.2), or points to a lock file that does
 - [ ] It states the licence
 - [ ] It says where the data are, ideally with their own DOI
@@ -77,8 +77,8 @@ Condensed from the TADA guidelines.
 
 **Before you submit** — [full chapter](#code-review)
 
-- [ ] Someone else (a colleague or co-author) has run the whole project from the archived files, successfully (if you work alone, see the tip under [A project layout that works](#quickstart-layout))
-- [ ] `set.seed()` / `random.seed()` is set before anything that uses random numbers, such as simulations or MCMC (Markov chain Monte Carlo, a method for fitting models by random sampling; [SORTEE Stage 6](#sortee), [Pick et al. 2026]{.tada-cite data-key="pick-2026"}; not a TADA requirement; see [Code review](#code-review))
+- [ ] Someone else (a colleague or co-author) has run the whole project from a clean copy of the folder, successfully (if you work alone, do this yourself; see the Wiki Tip below this checklist)
+- [ ] `set.seed()` / `random.seed()` is set before anything that uses random numbers, such as simulations or MCMC (Markov chain Monte Carlo, a method for fitting models by random sampling; [SORTEE Stage 6](#sortee), [Pick et al. 2026]{.tada-cite data-key="pick-2026"}; not a TADA requirement; see [Code review](#code-review), and for NumPy see the Wiki Tip in [Common failures at each stage](#sortee-common-failures))
 
 ### Data {.unlisted .unnumbered}
 
@@ -132,15 +132,15 @@ a reader can see the order and purpose of every file without asking you.
 :::
 
 ```
-my-project/
+MyProject/
 ├── README.md                 <- start here: what this is, how to run it
 ├── LICENSE                   <- how others may use the code
-├── my-project.Rproj          <- or a Python virtual environment
+├── MyProject.Rproj           <- or requirements.txt for Python
 ├── data/
 │   ├── raw/                  <- never edited by any script
-│   │   └── caterpillars_2024.csv
+│   │   └── caterpillar_data.csv
 │   └── processed/            <- written by 01_, read by 02_
-│       └── caterpillars_clean.csv
+│       └── caterpillar_clean.csv
 ├── R/                        <- or scripts/, or src/
 │   ├── 01_clean_data.R
 │   ├── 02_fit_models.R
@@ -167,7 +167,7 @@ SORTEE guidelines ([Pick et al. 2026]{.tada-cite data-key="pick-2026"}, Stage 6)
 
 | Mistake | Why it breaks | Fix |
 |---|---|---|
-| `setwd("C:/Users/ed/Desktop/analysis")` | The path exists on exactly one computer | Open the project through its `.Rproj` file, or start Python inside the project folder, and build paths with `here()` / `pyprojroot` (packages you install; see [Transferable](#transferable-paths)) |
+| `setwd("C:/Users/Ed/Desktop/MyProject/data/raw")` | The path exists on exactly one computer | Open the project through its `.Rproj` file, or start Python inside the project folder, and build paths with `here()` / `pyprojroot` (packages you install; see [Transferable](#transferable-paths)) |
 | Code shared as a `.pdf` or `.docx` | Copying and pasting code can change characters such as apostrophes, alter white space, or add line numbers and headers, causing errors that are hard to spot | Save as `.R` / `.py`; see [Transferable](#transferable-filetype) |
 | No `set.seed()` before a simulation or MCMC run | Results change every run, so nobody can tell a real mismatch from noise | Set a seed at the top of each independently runnable section; see the example in [The SORTEE guidelines](#sortee-common-failures) |
 
@@ -190,7 +190,7 @@ looks different.
 
 1. Make a free account at <https://zenodo.org>. You can log in with ORCID or GitHub.
 2. Choose **New upload** and add the files from your project folder (or a single `.zip` of the folder if there are many).
-3. Fill in the details: the upload type (**Software** for code), a title, the authors, a description, and a **licence**.
+3. Fill in the details: the upload type (**Software** for code), a title, the authors, a description, and a **licence**. If you are archiving data and code together, add a licence for each ([Zenodo accepts more than one](https://help.zenodo.org/docs/deposit/describe-records/licenses/)) and say in the README which covers what.
 4. Choose **Publish**. Treat the files as permanent from this point. To fix a mistake in the files, create a **New version**, which gets its own DOI.
 5. Copy the DOI from the record page. Zenodo gives you two: a version-specific DOI for exactly this upload, and a base DOI that always points to the latest version. See [Available](#available-cite) for which to cite.
 :::
