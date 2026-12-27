@@ -87,7 +87,7 @@ blank template is at
 :::
 
 ::: {.tada-note}
-**Generate the README instead of writing it.** The TADA paper points to [READMEBuilder](https://github.com/EIvimeyCook/READMEBuilder) ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}), an R package with a built-in Shiny app that walks you through the fields above and writes a `README.md`. It covers project metadata, per-column data summaries, a directory map, script run order, detected package versions, and separate code and data licences. Install with `pak::pak("EIvimeyCook/READMEBuilder")`, then run `build_readme()`.
+**Generate the README instead of writing it.** The TADA paper points to [READMEBuilder](https://github.com/EIvimeyCook/READMEBuilder) ([Ivimey-Cook et al. 2025b]{.tada-cite data-key="ivimey-cook-2025-tada"}), an R package with a built-in Shiny app that walks you through the fields above and writes a `README.md`. It covers project metadata, per-column data summaries, a directory map, script run order, detected package versions, and separate code and data licences. To install it, run `install.packages("pak")` and then `pak::pak("EIvimeyCook/READMEBuilder")`. To start it, run `READMEBuilder::build_readme()`.
 :::
 
 ````markdown
@@ -134,7 +134,7 @@ Key packages:
 LLM use: none.
 
 ## How to run
-Open `caterpillars.Rproj` in RStudio, then run the scripts in order:
+Open `MyProject.Rproj` in RStudio, then run the scripts in order:
 
   1. `R/01_clean_data.R`    reads data/raw/caterpillar_data.csv
                             writes data/processed/caterpillar_clean.csv
@@ -189,7 +189,8 @@ The code is visible but cannot lawfully be reused.
 The documentation must name a licence that says how others can use, modify and
 share the code. Licences differ in whether attribution is required (whether you
 must be credited), whether the code can be modified and whether it can be used
-commercially.
+commercially. Once you have chosen one, see
+[How to attach it](#documented-attach).
 
 ### Choosing one {.unlisted .unnumbered}
 
@@ -248,22 +249,6 @@ code**. Code uploaded to Dryad as software is published on Zenodo instead
 If your repository applies a single repository-wide licence, check whether it
 suits *both* your data and your code before depositing them together.
 
-#### How to attach it {.unlisted .unnumbered}
-
-Either route works. Some licence texts, such as MIT, contain placeholders for the
-year and your name, so fill those in.
-
-**Add a licence file.** Decide which licence fits your project using
-<https://choosealicense.com/>, copy its text, and save it in your project next to
-the code as a licence file, named `LICENSE` or `LICENSE.md` so that GitHub finds it
-([GitHub Docs n.d.]{.tada-cite data-key="github-licensing"}).
-
-**Let the repository do it.** Some repositories, such as **Zenodo**, let you
-choose the licence when you archive the code. It is then attached to the project
-without you creating a file. Check what you select: repository defaults are
-data licences (CC BY 4.0 at Zenodo, CC0 at Figshare), so pick a code licence
-such as MIT for the code.
-
 :::
 
 ### Questions that determine the choice {.unlisted .unnumbered}
@@ -287,6 +272,22 @@ The SORTEE guidelines require a licence for both data (Guideline 1.2) and code
 **do not recommend or enforce any specific type**, so you only have to choose
 and state one. For **code** they state a preference for **permissive code licences whenever possible** (Stage 3.2).
 :::
+
+### How to attach it {#documented-attach .unlisted .unnumbered}
+
+There are two ways to attach a licence, and either works. Some licence texts, such as MIT, contain placeholders for the
+year and your name, so fill those in.
+
+**Add a licence file.** Decide which licence fits your project using
+<https://choosealicense.com/>, copy its text, and save it in your project next to
+the code as a licence file, named `LICENSE` or `LICENSE.md` so that GitHub finds it
+([GitHub Docs n.d.]{.tada-cite data-key="github-licensing"}).
+
+**Let the repository do it.** Some repositories, such as **Zenodo**, let you
+choose the licence when you archive the code. It is then attached to the project
+without you creating a file. Check what you select: repository defaults are
+data licences (CC BY 4.0 at Zenodo, CC0 at Figshare), so pick a code licence
+such as MIT for the code.
 
 ## Checklist {#documented-checklist}
 

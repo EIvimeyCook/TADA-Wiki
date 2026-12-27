@@ -52,10 +52,19 @@ You do not need to be an experienced programmer. If you can write and run an R
 or Python script, you can follow this wiki. You do not need Git, Docker or unit
 testing either; where they help, they are mentioned as optional.
 
+Your code does not have to be perfect either. Perfection is never possible, and
+there is **no such thing as bad code** ([Barnes 2010]{.tada-cite data-key="barnes-2010"};
+[Ivimey-Cook et al. 2023]{.tada-cite data-key="ivimey-cook-2023"}).
+
 ::: {.tada-key}
 **Submitting soon?** Go straight to [Start here](#quickstart). It is a
 checklist you can work through with your project open, and most items link to
 a fuller explanation if you need one.
+
+**Not submitting yet?** Read the four principles in order:
+[Transferable](#transferable), [Available](#available),
+[Documented](#documented) and [Annotated](#annotated). Then come back to
+[Start here](#quickstart) when you are ready to submit.
 :::
 
 ## Jump in {.unnumbered}

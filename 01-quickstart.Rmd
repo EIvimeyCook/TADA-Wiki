@@ -67,7 +67,7 @@ Condensed from the TADA guidelines.
 - [ ] It says what each file is, what order to run things in, what the code needs and what it produces
 - [ ] It flags anything slow or resource-hungry
 - [ ] It says whether and how large language models were used in code generation (SORTEE; not a TADA requirement)
-- [ ] A [licence](#documented-licence) is actually attached to the deposit
+- [ ] A [licence](#documented-licence) is actually attached to the deposit ([how to attach one](#documented-attach))
 
 **Annotated** — [full chapter](#annotated)
 
@@ -78,7 +78,7 @@ Condensed from the TADA guidelines.
 **Before you submit** — [full chapter](#code-review)
 
 - [ ] Someone else (a colleague or co-author) has run the whole project from a clean copy of the folder, successfully (if you work alone, do this yourself; see the Wiki Tip below this checklist)
-- [ ] `set.seed()` / `random.seed()` is set before anything that uses random numbers, such as simulations or MCMC (Markov chain Monte Carlo, a method for fitting models by random sampling; [SORTEE Stage 6](#sortee), [Pick et al. 2026]{.tada-cite data-key="pick-2026"}; not a TADA requirement; see [Code review](#code-review), and for NumPy see the Wiki Tip in [Common failures at each stage](#sortee-common-failures))
+- [ ] A [seed](#sortee-common-failures) is set before anything that uses random numbers: `set.seed()` in R, `random.seed()` in Python, with a separate one for NumPy (SORTEE; not a TADA requirement)
 
 ### Data {.unlisted .unnumbered}
 
@@ -178,7 +178,13 @@ project and replace the angle-bracketed parts. The
 [Documented](#documented-readme) chapter explains each field and why it is
 there.
 
-Or generate one with [READMEBuilder](https://github.com/EIvimeyCook/READMEBuilder) (`pak::pak("EIvimeyCook/READMEBuilder")`, then `build_readme()`), a Shiny app that fills in these fields from your project and writes the `README.md`.
+Or generate one with [READMEBuilder](https://github.com/EIvimeyCook/READMEBuilder), a Shiny app that fills in these fields from your project and writes the `README.md`. In R:
+
+```r
+install.packages("pak")   # only needed once
+pak::pak("EIvimeyCook/READMEBuilder")
+READMEBuilder::build_readme()
+```
 
 ## Archiving on Zenodo, step by step {#quickstart-zenodo}
 
@@ -188,10 +194,19 @@ Zenodo is free and a sensible default if you are unsure where to deposit
 occasionally, so check [Zenodo's help](https://help.zenodo.org/) if something
 looks different.
 
+**Is your code on GitHub?** You can link the repository to Zenodo and make a
+release instead of uploading files yourself; see [Available](#available-github).
+
+**Need the DOI for your manuscript or README first?** You can [reserve one](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/)
+while the upload is still a draft. Once you have an account (step 1), start a new
+upload, answer **No** when asked if you already have a DOI, and choose
+**Get a DOI now!** Add the DOI to your README, then make the `.zip` and add it to
+the same draft (step 2). The link starts working once you publish.
+
 1. Make a free account at <https://zenodo.org>. You can log in with ORCID or GitHub.
-2. Choose **New upload** and add the files from your project folder (or a single `.zip` of the folder if there are many).
+2. Make a `.zip` of your whole project folder, then choose **New upload** and add it. [Zenodo does not support folders](https://support.zenodo.org/help/en-gb/1-upload-deposit/74-can-i-upload-folders-directories), so files uploaded one by one lose their folder structure and the relative paths in your code stop working.
 3. Fill in the details: the upload type (**Software** for code), a title, the authors, a description, and a **licence**. If you are archiving data and code together, add a licence for each ([Zenodo accepts more than one](https://help.zenodo.org/docs/deposit/describe-records/licenses/)) and say in the README which covers what.
-4. Choose **Publish**. Treat the files as permanent from this point. To fix a mistake in the files, create a **New version**, which gets its own DOI.
+4. Choose **Publish**. This normally makes the files public straight away, so if you do not want that before the paper is accepted, leave the upload as a draft or restrict access to it for now (see [how to do it on Zenodo](#available-anonymous)). Treat the files as permanent from this point. To fix a mistake in the files, create a **New version**, which gets its own DOI.
 5. Copy the DOI from the record page. Zenodo gives you two: a version-specific DOI for exactly this upload, and a base DOI that always points to the latest version. See [Available](#available-cite) for which to cite.
 :::
 
